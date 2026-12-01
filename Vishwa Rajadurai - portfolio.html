@@ -1,0 +1,1989 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Vishwa Rajadurai Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio of Vishwa Rajadurai, entry-level AI/ML engineer: machine learning, deep learning, generative AI, NLP and LLMs.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Vishwa Rajadurai | AI/ML Engineer">
+<meta property="og:description" content="B.Tech AI and Data Science. AI &amp; ML Intern building practical AI-powered solutions.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vishwa Rajadurai",
+  "jobTitle": "AI and ML Intern",
+  "description": "B.Tech Artificial Intelligence and Data Science student working in machine learning, generative AI and NLP.",
+  "sameAs": ["https://www.linkedin.com/in/vishwa-rajadurai", "https://github.com/vishwarajadurai-maker"]
+}
+</script>
+<meta name="theme-color" content="#05060c">
+<script>
+/* Apply the saved theme before the page paints (default: violet, dark) */
+(function () {
+  var t = 'violet', m = 'dark';
+  try {
+    var a = localStorage.getItem('vr-theme'), b = localStorage.getItem('vr-mode');
+    if (a === 'violet' || a === 'ocean' || a === 'emerald') t = a;
+    if (b === 'light' || b === 'dark') m = b;
+  } catch (e) {}
+  var d = document.documentElement;
+  d.setAttribute('data-theme', t); d.setAttribute('data-mode', m);
+})();
+</script>
+<style>
+/* Layout: React single page. Full-screen slides (one section per screen) over a fixed Three.js neural-network tunnel; floating pill nav, section dots on wide screens, auto-scroll pill bottom right. */
+:root {
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius: 14px;
+}
+/* THEMES: 3 colour themes (violet, ocean, emerald) x dark / light mode. Everything below uses these variables. */
+:root, html[data-theme="violet"][data-mode="dark"] {
+  --bg: #05060c;
+  --bg-rgb: 5,6,12;
+  --navy-rgb: 10,17,48;
+  --surface: #0b1022;
+  --surface-rgb: 11,16,34;
+  --surface-2: #111836;
+  --surface2-rgb: 17,24,54;
+  --panel-rgb: 10,15,36;
+  --line: #1c2548;
+  --line-rgb: 28,37,72;
+  --line-2: #3a4577;
+  --dim: #5b6490;
+  --fg: #e9ecfa;
+  --muted: #9aa2c8;
+  --accent: #8f7dff;
+  --accent-rgb: 143,125,255;
+  --accent-2: #4f7dff;
+  --accent2-rgb: 79,125,255;
+  --accent-hi: #a293ff;
+  --accent2-hi: #6d94ff;
+  --flash1-rgb: 176,156,255;
+  --flash2-rgb: 86,110,255;
+  --ok: #5fd6a4;
+  --ok-rgb: 95,214,164;
+  --on-accent: #070816;
+  --err: #ff9aa8;
+  --grad1: #ffffff;
+  --grad2: #b9b0ff;
+  --grad3: #7f9dff;
+  --shot: #080c1c;
+  --sv-grid: #1a2244;
+  --sv-panel: #0e1430;
+  --sv-panel-line: #222c58;
+  --pt1: #1a2150;
+  --pt2: #0b1022;
+  --pt3: #070a17;
+  --hue: 0deg;
+  color-scheme: dark;
+}
+html[data-theme="violet"][data-mode="light"] {
+  --bg: #f4f5fb;
+  --bg-rgb: 244,245,251;
+  --navy-rgb: 226,230,250;
+  --surface: #ffffff;
+  --surface-rgb: 255,255,255;
+  --surface-2: #eef0fa;
+  --surface2-rgb: 238,240,250;
+  --panel-rgb: 255,255,255;
+  --line: #d8dcf0;
+  --line-rgb: 216,220,240;
+  --line-2: #b3bad9;
+  --dim: #7f88b3;
+  --fg: #11152b;
+  --muted: #4d5580;
+  --accent: #5b46e6;
+  --accent-rgb: 91,70,230;
+  --accent-2: #2f5bea;
+  --accent2-rgb: 47,91,234;
+  --accent-hi: #4936d3;
+  --accent2-hi: #2349c9;
+  --flash1-rgb: 91,70,230;
+  --flash2-rgb: 47,91,234;
+  --ok: #0b9a6a;
+  --ok-rgb: 11,154,106;
+  --on-accent: #ffffff;
+  --err: #c2243f;
+  --grad1: #11152b;
+  --grad2: #5b46e6;
+  --grad3: #2f5bea;
+  --shot: #eef0fb;
+  --sv-grid: #dde1f3;
+  --sv-panel: #ffffff;
+  --sv-panel-line: #cdd3ec;
+  --pt1: #e4e7fb;
+  --pt2: #f4f5fb;
+  --pt3: #d9def5;
+  --hue: 0deg;
+  color-scheme: light;
+}
+html[data-theme="ocean"][data-mode="dark"] {
+  --bg: #050a0c;
+  --bg-rgb: 5,10,12;
+  --navy-rgb: 10,41,48;
+  --surface: #0b1f22;
+  --surface-rgb: 11,31,34;
+  --surface-2: #112f36;
+  --surface2-rgb: 17,47,54;
+  --panel-rgb: 10,31,36;
+  --line: #1c4148;
+  --line-rgb: 28,65,72;
+  --line-2: #3a6c77;
+  --dim: #5b8690;
+  --fg: #e9f7fa;
+  --muted: #9abfc8;
+  --accent: #38bdf8;
+  --accent-rgb: 56,189,248;
+  --accent-2: #3b82f6;
+  --accent2-rgb: 59,130,246;
+  --accent-hi: #7dd3fc;
+  --accent2-hi: #60a5fa;
+  --flash1-rgb: 125,211,252;
+  --flash2-rgb: 59,130,246;
+  --ok: #5fd6a4;
+  --ok-rgb: 95,214,164;
+  --on-accent: #070816;
+  --err: #ff9aa8;
+  --grad1: #ffffff;
+  --grad2: #bae6fd;
+  --grad3: #7dd3fc;
+  --shot: #08191c;
+  --sv-grid: #1a3d44;
+  --sv-panel: #0e2a30;
+  --sv-panel-line: #224e58;
+  --pt1: #1a4350;
+  --pt2: #0b1f22;
+  --pt3: #071417;
+  --hue: -55deg;
+  color-scheme: dark;
+}
+html[data-theme="ocean"][data-mode="light"] {
+  --bg: #f4f9fb;
+  --bg-rgb: 244,249,251;
+  --navy-rgb: 226,245,250;
+  --surface: #ffffff;
+  --surface-rgb: 255,255,255;
+  --surface-2: #eef8fa;
+  --surface2-rgb: 238,248,250;
+  --panel-rgb: 255,255,255;
+  --line: #d8ebf0;
+  --line-rgb: 216,235,240;
+  --line-2: #b3d2d9;
+  --dim: #7fa9b3;
+  --fg: #11252b;
+  --muted: #4d7580;
+  --accent: #0284c7;
+  --accent-rgb: 2,132,199;
+  --accent-2: #2563eb;
+  --accent2-rgb: 37,99,235;
+  --accent-hi: #0369a1;
+  --accent2-hi: #1d4ed8;
+  --flash1-rgb: 2,132,199;
+  --flash2-rgb: 37,99,235;
+  --ok: #0b9a6a;
+  --ok-rgb: 11,154,106;
+  --on-accent: #ffffff;
+  --err: #c2243f;
+  --grad1: #0b2a3d;
+  --grad2: #0284c7;
+  --grad3: #2563eb;
+  --shot: #eef8fb;
+  --sv-grid: #ddeff3;
+  --sv-panel: #ffffff;
+  --sv-panel-line: #cde7ec;
+  --pt1: #e4f6fb;
+  --pt2: #f4f9fb;
+  --pt3: #d9f0f5;
+  --hue: -55deg;
+  color-scheme: light;
+}
+html[data-theme="emerald"][data-mode="dark"] {
+  --bg: #050c08;
+  --bg-rgb: 5,12,8;
+  --navy-rgb: 10,48,23;
+  --surface: #0b2212;
+  --surface-rgb: 11,34,18;
+  --surface-2: #11361e;
+  --surface2-rgb: 17,54,30;
+  --panel-rgb: 10,36,19;
+  --line: #1c482a;
+  --line-rgb: 28,72,42;
+  --line-2: #3a7750;
+  --dim: #5b906e;
+  --fg: #e9faef;
+  --muted: #9ac8ab;
+  --accent: #34d399;
+  --accent-rgb: 52,211,153;
+  --accent-2: #14b8a6;
+  --accent2-rgb: 20,184,166;
+  --accent-hi: #6ee7b7;
+  --accent2-hi: #5eead4;
+  --flash1-rgb: 110,231,183;
+  --flash2-rgb: 45,212,191;
+  --ok: #5fd6a4;
+  --ok-rgb: 95,214,164;
+  --on-accent: #070816;
+  --err: #ff9aa8;
+  --grad1: #ffffff;
+  --grad2: #a7f3d0;
+  --grad3: #5eead4;
+  --shot: #081c0f;
+  --sv-grid: #1a4428;
+  --sv-panel: #0e301a;
+  --sv-panel-line: #225835;
+  --pt1: #1a5030;
+  --pt2: #0b2212;
+  --pt3: #07170d;
+  --hue: -100deg;
+  color-scheme: dark;
+}
+html[data-theme="emerald"][data-mode="light"] {
+  --bg: #f4fbf7;
+  --bg-rgb: 244,251,247;
+  --navy-rgb: 226,250,235;
+  --surface: #ffffff;
+  --surface-rgb: 255,255,255;
+  --surface-2: #eefaf2;
+  --surface2-rgb: 238,250,242;
+  --panel-rgb: 255,255,255;
+  --line: #d8f0e1;
+  --line-rgb: 216,240,225;
+  --line-2: #b3d9c0;
+  --dim: #7fb392;
+  --fg: #112b1b;
+  --muted: #4d8060;
+  --accent: #059669;
+  --accent-rgb: 5,150,105;
+  --accent-2: #0d9488;
+  --accent2-rgb: 13,148,136;
+  --accent-hi: #047857;
+  --accent2-hi: #0f766e;
+  --flash1-rgb: 5,150,105;
+  --flash2-rgb: 13,148,136;
+  --ok: #0b9a6a;
+  --ok-rgb: 11,154,106;
+  --on-accent: #ffffff;
+  --err: #c2243f;
+  --grad1: #0a2e24;
+  --grad2: #059669;
+  --grad3: #0d9488;
+  --shot: #eefbf3;
+  --sv-grid: #ddf3e5;
+  --sv-panel: #ffffff;
+  --sv-panel-line: #cdecd8;
+  --pt1: #e4fbed;
+  --pt2: #f4fbf7;
+  --pt3: #d9f5e3;
+  --hue: -100deg;
+  color-scheme: light;
+}
+
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-snap-type: y proximity; }
+@media (min-width: 961px) and (min-height: 820px) { html { scroll-snap-type: y mandatory; } }
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 520px at 85% -5%, rgba(var(--accent-rgb),.16), transparent 60%),
+    radial-gradient(800px 600px at -10% 22%, rgba(var(--navy-rgb),.95), transparent 65%),
+    radial-gradient(700px 500px at 100% 60%, rgba(var(--accent2-rgb),.07), transparent 60%),
+    var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--bg);
+}
+#bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; display: block; }
+.scrim {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(62% 58% at 50% 50%, rgba(var(--bg-rgb),.5), rgba(var(--bg-rgb),0) 100%);
+}
+/* Lightning glow: sits where a bolt strikes, brightness is driven by the 3D scene */
+.flash {
+  position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: 0; mix-blend-mode: screen;
+  background: radial-gradient(42% 48% at var(--fx, 50%) var(--fy, 50%), rgba(var(--flash1-rgb),.5), rgba(var(--flash2-rgb),.16) 48%, rgba(0,0,0,0) 78%);
+}
+.wrap { max-width: 1120px; margin-inline: auto; }
+main { position: relative; z-index: 1; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; letter-spacing: -0.02em; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+/* Header */
+.site-header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; padding-top: 12px; }
+.bar {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 10px 12px 10px 16px;
+  background: rgba(var(--panel-rgb),.78);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line); border-radius: 999px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-display); font-weight: 700; }
+.mono-mark {
+  width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center;
+  font: 500 .8rem var(--font-mono); color: #fff;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+.nav { display: flex; gap: 2px; }
+.nav a {
+  text-decoration: none; color: var(--muted); font-size: .92rem; font-weight: 500;
+  padding: 7px 13px; border-radius: 999px; transition: color .2s, background .2s;
+}
+.nav a:hover, .nav a.active { color: var(--fg); background: rgba(var(--accent-rgb),.13); }
+.menu-btn {
+  display: none; background: none; border: 1px solid var(--line); color: var(--fg);
+  border-radius: 999px; padding: 7px 14px; font: 500 .85rem var(--font-body); cursor: pointer;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px 22px; border-radius: 999px; font: 600 .95rem var(--font-body);
+  text-decoration: none; border: 1px solid var(--line); color: var(--fg);
+  background: transparent; cursor: pointer; transition: transform .2s, border-color .2s, background .2s;
+}
+.btn:hover { transform: translateY(-2px); border-color: var(--accent); background: rgba(var(--accent-rgb),.08); }
+.btn.primary { border-color: transparent; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: var(--on-accent); }
+.btn.primary:hover { background: linear-gradient(135deg, var(--accent-hi), var(--accent2-hi)); }
+.btn.small { padding: 9px 16px; font-size: .86rem; }
+.btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+
+/* Slides: one section per screen */
+.slide {
+  min-height: 100svh; display: flex; flex-direction: column; justify-content: center;
+  padding-block: 104px 72px; scroll-snap-align: start; scroll-snap-stop: normal;
+}
+.eyebrow { font: 500 .78rem var(--font-mono); color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
+.sec-title { font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin-top: 10px; }
+.lede { color: var(--muted); max-width: 62ch; margin-top: 14px; }
+.sec-head { margin-bottom: 32px; }
+.card {
+  background: linear-gradient(180deg, rgba(var(--surface2-rgb),.72), rgba(var(--surface-rgb),.72)); border: 1px solid var(--line); border-radius: var(--radius);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 56px; align-items: center; }
+.status {
+  display: inline-flex; align-items: center; gap: 10px; font: 500 .78rem var(--font-mono);
+  color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+  background: rgba(var(--surface-rgb),.7);
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 4px rgba(var(--ok-rgb),.15); }
+.hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.6rem); margin-top: 22px; }
+.grad {
+  background: linear-gradient(100deg, var(--grad1) 10%, var(--grad2) 55%, var(--grad3) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.role { margin-top: 14px; font: 500 .95rem var(--font-mono); color: var(--accent); letter-spacing: .02em; }
+.degree { margin-top: 6px; font: 400 .85rem var(--font-mono); color: var(--muted); }
+.intro { margin-top: 22px; max-width: 56ch; color: var(--muted); font-size: 1.08rem; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.portrait-wrap { display: flex; justify-content: center; }
+.portrait {
+  position: relative; width: 100%; max-width: 330px; aspect-ratio: 4 / 5; border-radius: 28px; padding: 1px;
+  background: linear-gradient(160deg, rgba(var(--accent-rgb),.7), rgba(var(--accent2-rgb),.15) 45%, rgba(var(--line-rgb),.6));
+}
+.portrait-inner {
+  height: 100%; border-radius: 27px; overflow: hidden; position: relative;
+  background: radial-gradient(120% 80% at 50% 0%, var(--pt1) 0%, var(--pt2) 60%, var(--pt3) 100%);
+}
+.portrait-inner svg, .portrait-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.portrait-tag {
+  position: absolute; left: 14px; right: 14px; bottom: 14px; display: flex; justify-content: space-between; gap: 8px;
+  font: 400 .72rem var(--font-mono); color: var(--muted);
+  background: rgba(var(--bg-rgb),.72); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px;
+}
+
+/* About */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 40px; }
+.about-copy { display: grid; gap: 16px; color: var(--muted); }
+.about-copy strong { color: var(--fg); font-weight: 600; }
+.interests { display: grid; gap: 12px; }
+.interest { padding: 18px 20px; transition: border-color .2s, transform .2s; }
+.interest:hover { border-color: rgba(var(--accent-rgb),.55); transform: translateY(-2px); }
+.interest h3 { font-size: 1.05rem; }
+.interest p { color: var(--muted); font-size: .92rem; margin-top: 6px; }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+@media (min-width: 861px) { .skills { grid-template-columns: repeat(3, 1fr); } }
+.skill-group { padding: 22px; }
+.skill-group h3 { font: 500 .78rem var(--font-mono); color: var(--accent); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  font: 500 .84rem var(--font-body); padding: 6px 13px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(var(--bg-rgb),.55); color: var(--fg);
+  transition: border-color .2s, background .2s;
+}
+.chip:hover { border-color: var(--accent); background: rgba(var(--accent-rgb),.1); }
+.chip.tag { font: 400 .74rem var(--font-mono); color: var(--muted); padding: 4px 10px; }
+
+/* Experience */
+.exp { padding: 30px; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 36px; }
+.exp-meta h3 { font-size: 1.5rem; }
+.exp-meta .company { margin-top: 6px; color: var(--accent); font-weight: 600; }
+.exp-meta .when { margin-top: 12px; font: 400 .8rem var(--font-mono); color: var(--muted); }
+.exp-cols { display: grid; gap: 22px; }
+.exp-cols h4 { margin: 0 0 8px; font: 500 .78rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+ul.clean { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+ul.clean li { position: relative; padding-left: 20px; color: var(--fg); }
+ul.clean li::before { content: ""; position: absolute; left: 0; top: .7em; width: 8px; height: 1px; background: var(--accent); }
+
+/* Projects */
+.project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; transition: border-color .25s; }
+.project:hover { border-color: rgba(var(--accent-rgb),.5); }
+.shot { background: var(--shot); border-right: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 18px; }
+.shot svg { width: 100%; height: auto; max-width: 100%; display: block; }
+.p-body { padding: 28px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.p-kicker { font: 500 .74rem var(--font-mono); color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
+.p-body h3 { font-size: 1.55rem; }
+.p-sum { color: var(--muted); }
+.p-facts { display: grid; gap: 10px; margin: 0; }
+.p-facts div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 12px; font-size: .92rem; }
+.p-facts dt { font: 500 .74rem var(--font-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; padding-top: 3px; }
+.p-facts dd { margin: 0; color: var(--fg); }
+.p-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+
+/* SVG illustration tokens */
+.sv-bg { fill: var(--shot); }
+.sv-grid { stroke: var(--sv-grid); stroke-width: 1; }
+.sv-axis { stroke: var(--line-2); stroke-width: 1.2; }
+.sv-text { fill: var(--muted); font: 400 11px "JetBrains Mono", ui-monospace, monospace; }
+.sv-text-strong { fill: var(--fg); font: 500 12px "JetBrains Mono", ui-monospace, monospace; }
+.sv-dot { fill: var(--accent); fill-opacity: .85; }
+.sv-line { stroke: var(--accent-2); stroke-width: 2.4; fill: none; stroke-linecap: round; }
+.sv-panel { fill: var(--sv-panel); stroke: var(--sv-panel-line); stroke-width: 1; }
+.sv-accent { fill: var(--accent); }
+.sv-blue { fill: var(--accent-2); }
+.sv-ok { fill: var(--ok); }
+
+/* Project sample-interface panel */
+.shot { align-items: center; }
+.ui { width: 100%; max-width: 400px; font-family: var(--font-mono); }
+.ui-title { margin: 0; font-weight: 600; font-size: .95rem; color: var(--fg); }
+.ui-sub { margin: 4px 0 0; font-size: .8rem; color: var(--muted); }
+.ui-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; padding: 11px 14px; font-size: .85rem; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; background: rgba(var(--surface2-rgb),.6); }
+.ui-row > span { display: inline-flex; align-items: center; gap: 12px; }
+.ui-val { font-weight: 500; color: var(--fg); }
+.ui-val.ok { color: var(--ok); }
+.ui-badge { font-style: normal; font-weight: 500; font-size: .82rem; padding: 3px 9px; border-radius: 6px; background: var(--accent); color: var(--on-accent); }
+.ui-route { position: relative; display: flex; justify-content: space-between; margin: 34px 0 20px; }
+.ui-route::before { content: ""; position: absolute; left: 8px; right: 8px; top: 8px; border-top: 2px dashed var(--line); }
+.ui-route::after { content: ""; position: absolute; left: 8px; width: calc(75% - 8px); top: 7px; height: 2px; background: var(--accent-2); }
+.ui-stop { position: relative; z-index: 1; display: grid; justify-items: center; gap: 8px; font-size: .75rem; color: var(--muted); }
+.ui-stop i { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); }
+.ui-stop.you i { width: 20px; height: 20px; margin: -2px; background: var(--bg); border: 2px solid var(--ok); }
+.ui-stop.end i { background: var(--bg); border: 2px solid var(--dim); }
+.ui-drop { margin-top: 14px; display: grid; place-items: center; height: 96px; font-size: .78rem; color: var(--muted); border: 1px dashed var(--line-2); border-radius: 10px; background: rgba(var(--bg-rgb),.5); }
+.ui-bar { display: grid; grid-template-columns: 84px minmax(0, 1fr) 40px; align-items: center; gap: 10px; margin-top: 12px; font-size: .82rem; color: var(--muted); }
+.ui-bar i { display: block; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.ui-bar u { display: block; height: 100%; border-radius: 99px; background: var(--accent-2); }
+.ui-bar.top { color: var(--fg); }
+.ui-bar.top u { background: var(--ok); }
+.ui-bar b { font-weight: 500; text-align: right; }
+.ui-cap { margin: 22px 0 0; text-align: center; font-size: .76rem; color: var(--muted); }
+
+.ui-msg { margin-top: 12px; max-width: 90%; padding: 10px 14px; font-size: .82rem; line-height: 1.5; border-radius: 12px; }
+.ui-msg.user { margin-left: auto; background: var(--accent); color: var(--on-accent); border-bottom-right-radius: 4px; }
+.ui-msg.bot { color: var(--fg); background: rgba(var(--surface2-rgb),.6); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+
+/* Education */
+.edu { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.edu .card { padding: 26px; }
+.edu h3 { font-size: 1.25rem; }
+.edu .sub { color: var(--accent); font-weight: 600; margin-top: 6px; }
+.edu .meta { color: var(--muted); font: 400 .8rem var(--font-mono); margin-top: 10px; }
+.edu h4 { font: 500 .78rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 14px; }
+
+/* Certifications */
+.cert-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.cert-grid .card { padding: 26px; }
+.cert-grid h3 { font: 500 .78rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: 18px; }
+.cert-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.cert-list li { display: grid; gap: 2px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.cert-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.cert-list b { font-weight: 600; }
+.cert-list span { color: var(--muted); font-size: .9rem; }
+
+/* Contact */
+.contact { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 40px; align-items: start; }
+.links { display: grid; gap: 12px; margin-top: 26px; }
+.link-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; text-decoration: none; transition: border-color .2s, transform .2s; }
+a.link-row:hover { border-color: rgba(var(--accent-rgb),.55); transform: translateY(-2px); }
+.link-row .k { font: 500 .72rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.link-row .v { font-weight: 500; overflow-wrap: anywhere; min-width: 0; }
+.link-row > div { min-width: 0; }
+.copy-btn { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 999px; padding: 6px 12px; font: 500 .78rem var(--font-body); cursor: pointer; flex-shrink: 0; }
+.copy-btn:hover { color: var(--fg); border-color: var(--accent); }
+form { padding: 26px; display: grid; gap: 14px; }
+.row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+label { display: grid; gap: 6px; font-size: .86rem; font-weight: 500; color: var(--muted); }
+input, textarea {
+  width: 100%; font: 400 1rem var(--font-body); color: var(--fg); background: rgba(var(--bg-rgb),.65);
+  border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; transition: border-color .2s, box-shadow .2s;
+}
+textarea { min-height: 110px; resize: vertical; }
+input::placeholder, textarea::placeholder { color: var(--dim); }
+input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(var(--accent-rgb),.2); }
+.form-note { font-size: .86rem; color: var(--err); min-height: 1.2em; }
+.sent { display: grid; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: rgba(var(--bg-rgb),.55); font-size: .9rem; color: var(--muted); }
+.sent pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .82rem var(--font-mono); color: var(--fg); }
+footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; color: var(--muted); font-size: .88rem; }
+
+/* Section dots (wide screens) */
+.dots {
+  position: fixed; top: 50%; transform: translateY(-50%); z-index: 15; display: none; flex-direction: column; gap: 14px;
+  right: max(14px, calc(env(safe-area-inset-right, 0px) + 10px));
+}
+.dots a { position: relative; width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--dim); transition: transform .2s, background .2s, border-color .2s; }
+.dots a::before { content: ""; position: absolute; inset: -7px; }
+.dots a.active { background: var(--accent); border-color: var(--accent); transform: scale(1.3); }
+.dots a::after {
+  content: attr(data-label); position: absolute; right: 22px; top: 50%; transform: translateY(-50%);
+  font: 400 .72rem var(--font-mono); color: var(--fg); background: rgba(var(--panel-rgb),.95); border: 1px solid var(--line);
+  border-radius: 8px; padding: 4px 9px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s;
+}
+.dots a:hover::after, .dots a:focus-visible::after { opacity: 1; }
+@media (min-width: 1240px) { .dots { display: flex; } }
+
+/* Auto-scroll control */
+.auto {
+  position: fixed; z-index: 15; overflow: hidden; display: inline-flex; align-items: center; gap: 9px;
+  right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  padding: 9px 16px; border-radius: 999px; cursor: pointer; color: var(--fg);
+  font: 500 .78rem var(--font-mono); background: rgba(var(--panel-rgb),.9); border: 1px solid var(--line);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.auto:hover { border-color: var(--accent); }
+.auto .led { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); }
+.auto[aria-pressed="true"] .led { background: var(--ok); box-shadow: 0 0 0 3px rgba(var(--ok-rgb),.18); }
+.auto .prog { position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--accent); }
+.auto .prog.run { animation: fill var(--d, 8000ms) linear forwards; }
+@keyframes fill { from { width: 0; } to { width: 100%; } }
+
+
+/* Theme controls */
+.theme-ctl { display: flex; align-items: center; gap: 10px; }
+.swatches { display: flex; align-items: center; gap: 6px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; }
+.swatch {
+  width: 22px; height: 22px; border-radius: 50%; padding: 0; cursor: pointer; border: 2px solid transparent;
+  background: linear-gradient(135deg, var(--sw1), var(--sw2)); background-clip: padding-box;
+  box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0); transition: transform .2s, box-shadow .2s;
+}
+.swatch:hover { transform: scale(1.12); }
+.swatch.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--fg); }
+.mode-btn {
+  width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; padding: 0; cursor: pointer;
+  background: rgba(var(--accent-rgb), .08); color: var(--fg); border: 1px solid var(--line); transition: border-color .2s, background .2s, transform .2s;
+}
+.mode-btn:hover { border-color: var(--accent); background: rgba(var(--accent-rgb), .16); transform: rotate(12deg); }
+.mode-btn svg { width: 18px; height: 18px; display: block; }
+/* Theme recolouring for the 3D scene and the portrait (they are drawn with fixed violet colours) */
+#bg { filter: hue-rotate(var(--hue)); transition: opacity .3s; }
+.portrait-inner svg { filter: hue-rotate(var(--hue)); }
+html[data-mode="light"] #bg { filter: invert(1) hue-rotate(calc(180deg + var(--hue))); opacity: .55; }
+html[data-mode="light"] .portrait-inner svg { filter: invert(.92) hue-rotate(calc(180deg + var(--hue))); }
+html[data-mode="light"] .flash { display: none; }
+html[data-mode="light"] .btn.primary { color: var(--on-accent); }
+body, .bar, .card, .btn, .chip, .nav { transition-property: background-color, border-color, color, box-shadow; transition-duration: .25s; }
+@media (max-width: 1060px) {
+  .theme-ctl { margin-left: auto; }
+}
+@media (max-width: 520px) {
+  .brand > span:last-child { display: none; }
+  .theme-ctl { gap: 6px; }
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .portrait-wrap { justify-content: flex-start; }
+  .portrait { max-width: 260px; }
+  .about-grid, .exp, .contact { grid-template-columns: minmax(0, 1fr); }
+  .project { grid-template-columns: minmax(0, 1fr); }
+  .shot { border-right: 0; border-bottom: 1px solid var(--line); }
+}
+@media (max-width: 1060px) {
+  .menu-btn { display: inline-block; }
+  .nav {
+    display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column;
+    background: rgba(var(--panel-rgb),.96); border: 1px solid var(--line); border-radius: 18px; padding: 8px;
+  }
+  .nav.open { display: flex; }
+  .nav a { padding: 12px 16px; }
+}
+@media (max-width: 640px) {
+  .slide { padding-block: 92px 76px; }
+  .edu, .cert-grid, .row2 { grid-template-columns: minmax(0, 1fr); }
+  .exp { padding: 22px; }
+  .p-body { padding: 22px; }
+  .p-facts div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .cta .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+  .auto .prog.run { animation: none; }
+}
+
+/* Admin inbox (owner only) */
+.inbox-btn { position: fixed; left: 16px; bottom: max(16px, env(safe-area-inset-bottom, 0px)); z-index: 60; background: var(--surface-2); color: var(--fg); border: 1px solid var(--accent); border-radius: 999px; padding: 9px 16px; font: 600 14px var(--font-body); cursor: pointer; }
+.inbox-btn b { background: var(--accent); color: var(--on-accent); border-radius: 99px; padding: 1px 8px; margin-left: 6px; }
+.admin { position: fixed; inset: 0; z-index: 120; background: var(--bg); overflow-y: auto; padding: max(20px, env(safe-area-inset-top, 0px)) 20px 40px; }
+.admin-in { max-width: 820px; margin: 0 auto; }
+.admin-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+.admin h2 { font-family: var(--font-display); margin: 0; font-size: 28px; }
+.msg { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
+.msg.unread { border-color: var(--accent); }
+.msg h3 { margin: 0 0 2px; font-size: 17px; }
+.msg .mm { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+.msg pre { white-space: pre-wrap; word-break: break-word; font: inherit; margin: 0 0 12px; }
+.msg .acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.admin .note { color: var(--muted); }
+</style>
+
+<div id="root"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>window.RESUME_PDF_B64 = "JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL3Zpc2h3YS1yYWphZHVyYWkpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMTU0LjU5MzQgNzI2LjQ2MDcgMjkyLjMyNTggNzM4LjEyNDcgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS92aXNod2FyYWphZHVyYWktbWFrZXIpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMzM4LjU5MyA3MjYuNDYwNyA0ODYuNTg5NyA3MzguMTI0NyBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNiAwIG9iago8PAovQW5ub3RzIFsgNCAwIFIgNSAwIFIgXSAvQ29udGVudHMgMTAgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgCiAgL1RyYW5zIDw8Cgo+PiAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDkgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9BdXRob3IgKFZpc2h3YSBSYWphZHVyYWkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjExMzAyMzA0NDktMDgnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjExMzAyMzA0NDktMDgnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFZpc2h3YSBSYWphZHVyYWkgLSBBSSAmIE1MIEVuZ2luZWVyIFJlc3VtZSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNiAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDIzODAKPj4Kc3RyZWFtCkdhdUhNPnVUY0UmcS8qMGtiaFhRaCZuN09yamtsRTYzXTIoMEZaKEldaiZJNllYUDsmW1BHLHM5LDBbPzk2VFldKThfYWlQRXVoaT1rdS06cWwhYDlAIkFLa3BeQGdkUDtzVjRgLi8wPG1mNjlTQDZURDhdX0ExVmYtOztuWWpWZlxHXSYlZjc2THA/aE4mX3AiP1VLJExfLFYuKG0rK3NMQmFDZV1vdEo3ZydnRC5KVSU9OypzaUwxPmktQUJTaFlrU08wSXFKWVtBTTxzNF8oLXJxP3UsTFMnPSE/YSM2SyVsIiJubzcrVShwOjBZKnBTSVdHNzBhaWovQUg0RWI2bzckQzpxPV83RSEpXTM+SF8hPW5vQEMlVitROWM2NyNfXnI4UDo8PUEiJC1oJUBHOU9YR0Q3Kjwnb3BwYDNPQ0hkcDhhLVIlYDUvTGlfbmlnRSg7KGdJNVwuIkkjWj4kKUwyNjY9ImpPZiNiaUkkblxxPkoiVlJZXydoPVglPWJBNVBPQDhLJW0+Y2deQic2WFdqUEpyO2VESzRmRT9nJSg3U3A3NFhfQGNCVjFLU15QIjE5Jm0/RDwkb1MnOGoidTBALUBOW1FRbDZgUm81NHE6S1w4KFR1KTEuOkM9Y2U9bVhuQS5dJVorOWliPXAiKUZIMF5HUSNIdGwuJEs7X0tVW0IvTWAoUWlfZFU0TVktbFVbdFkxNkdCNnBmXGU2Nz0qOlQ4YyEoTjVTTmlUJ0wxdGhSWCRuRz81Qk0rbjV1TCwtK2xgKl4/I0wkPUdMTmtnWUksLzU4M2xVXlxvYT4oLidcR2dWVEwlV2ZJZDloWyZnamVGcUFYInMuZyw+SUImKllFQjZPT1xPR3JBLzFpZ15VakZCRUJLXmI1JG5ldDBgLTA5MHRkTChqaytAPzM2OiElaWtvNzpfbCgxIydwMy4rODpeT2huY1I0NlsjKE4qbytSIWRwSTNKTCojJypdaiEnOEVfMV9ub0xxJUFnKTdccSdUSypPTCF1Tkw+bVIvSSolJE9aXjMjMm1uTClhOzZfKCFoQUF0Xm5DZ2pGV0JUcE11b0JwOVhbJ19xXS8+U1c7YlVpPyImUVNLVDJgKjE0aC83TmxZSXRbZSkkXlcoITBdYyEpLCRiVzhQay5vUkRkaHNqVmQoci4qXU9RVSNZb0NQQ0tOIyxNNlFiME9WKllcQE9PbFgzJnQwYTgkNyg+aUtFRzBXSVxXR0VOOmU5NjVLKVpLV25BRjN0SEswRENDXUtiVmJIM0pUSSdzPCVqcTM4IzJUUzFnPmhQSyVbaG5AaWgmN1hjdUxbKVliNV9iJGdSNWBxZGJqNUYqSU5ANjIqQzh0XEFnMGhXQDgpPF5iVTQjITBFMmI/aCRrK0YkVWpzI2duVi0nWmJhUG00ZzlYQ0tiTSRLVj0tS0E+PVI6Yls3WjA7REc+Mk1jN2JmP0xNYks3aSRhQnQucUZPbkc+KFlTOEUrY2JhOG88Nj5zQFw0KmtdLlEicW1XLTpYcWAhMSFbVDlmQGwrL1AjZ3MmSVBRKS1hSnBUNz9hOSQpY3I4UmIicmIwaWAoKDQ7bWJvYkBASUIhbS9bZylcIXJtLlJxR046LFVqbkYkQjZQKUAuUkVMKzlEYSQuMkprbW8uIypzU3NNMi9xJFpSJG43YU91KGJBUmZRYi84UjxlOUdhJUxWPWZrIiw3WU1hYHJzQmRiNCsqOE5DaiRKZ0YiLSxYcmRfJjprcllsLVFUPWpnWkNKbGZkczMyYU4rP0pfcGJqWTopPGZEIi9qQFNQZ1ZJJjA+NiY/VGtnMDtmQ2ojbmdRLmRrbj0mZD9GWlFtQzQ+USxOU2w7UWQ+bW9UZFJzMSclVDpXQWByRT5yTnIkTjBZSUgwU2osQmYzWSo0Pil0JFUwJnQhcjcjKT5TYG5EbCJjZzJuNDtBUGs1JkZMZTlvQWNJU21jZSdLb3RBa0hDUUZQWTszVWNpZGtlUjtpcUAxVVY2ME1bWW5CLGUmb2tCNjBvZlQ8dWtFYTYxbl1raldoc1UxMWEsQF5rSmIoWjshRWtvdDVKNWI/ak5VKEJzR3JbWlhPaCpjUyhFQ3RgXDk+YTtmXF5fTy1TW29FKWEhaCRjKyM2MicsQlU3SWVPRCFeJlxOUkRNYzcjQkE4JCQuKilvUkszPEBtbz9cUihzJDZDQWg5MXVwMFhSM0sqbUReIUZkS0lsLyMuVSRUX0xCanFpWlElOSpBZDB1YGI9OEReI044RS1HaTElYjEsViUqLTAjPiVlI2JrYGotXFhwSzVtc11aQC1kaGRKO0FfQmZxaW5XOzE7ZjZFXiExSFwoUi9hTXIvXUExZFo0PiRuPUJoYyktaGVMI3I+bFNlPUVDMVZUPmAzc2ZIOWxdUmNUZ0gyJVpeWyUucXNUazVEN3NLQjs+LygyIyFbLUwkO2ReMVtLYjYnWVxldC1xb0YqVGlGSF8tWUlIPlYubDBMdSglRiUyTXRkTShdRENDJERpPCtvKyxvNjdjIyxMKWpVWEo+WDVZW0BwUz5jITJVQWEkOU1KSGpcaUVaJiEuMVZTIVs6cTNYXVskQ08kKCRxZiRDMkc9ZyIiUVJWaCZJZz4+OSZoNmJqTDdfZDdAWkc6RWowWy0hMGhKb0U2ZVM8OFNHMGhZbDQoSiIxY1g4QV9qLSI8JS0kSlxEXzhwS0dsb3BcTTxuQyRfRDRVYyxWRV1vJ01raEFPUUEpUWwzSyMsWj90LUsya2JpPERgJzE6RDRxcyZQUykjRSpaPGkjY1syXktsVkokQyshYDs0LS1jMlQ9Pmg9ck1Rbj90ME5lXmxwRDZaJmFyQWtrQi1fRSdIUiE0WFFobGc1JVteZU8hcktEbSU3LWZpIS8tZT9yI1RRNXFJc29BbS1QaXVHI2AocTdeZCROa25gc1plTjRuLSRbOWUnX0omLkdwZ3NSR1NLMVZNR1RsXElFaFNGSSI3YEppLGIjZzlmSU49IkA3UUAlXmtxVz8xajZRTyVqLnNuTigvOXU3K002VCJwSyo0TkIpWS5oQGFlcFo+RldgcUBFUlJXL10pPVAjXFBkU0ApVVQhIlNYOT1qI20+MT9vMl9EIjMtYW5NalZFR2wnQUIvTFVmMjtrXkZNRXBPPlAmQnQifj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNyAwMDAwMCBuIAowMDAwMDAwNzA4IDAwMDAwIG4gCjAwMDAwMDA5MzYgMDAwMDAgbiAKMDAwMDAwMTAwNCAwMDAwMCBuIAowMDAwMDAxMzE2IDAwMDAwIG4gCjAwMDAwMDEzNzUgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8Njk0MDI4ZTQzMDYwMTU5NjdjNDdlYWY5YTU0MzdlOWE+PDY5NDAyOGU0MzA2MDE1OTY3YzQ3ZWFmOWE1NDM3ZTlhPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA4IDAgUgovUm9vdCA3IDAgUgovU2l6ZSAxMQo+PgpzdGFydHhyZWYKMzg0NwolJUVPRgo=";</script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+(function () {
+  'use strict';
+  var h = React.createElement;
+  var html = htm.bind(h);
+  var useState = React.useState, useEffect = React.useEffect, useRef = React.useRef;
+
+  /* ------------------------------------------------------------------
+     DATA: edit your details here
+  ------------------------------------------------------------------ */
+var PROFILE = {
+    name: 'Vishwa Rajadurai',
+    initials: 'VR',
+    role: 'Entry-Level AI/ML Engineer | AI & ML Intern',
+    degree: 'B.Tech Artificial Intelligence and Data Science',
+    email: 'vishwarajadurai@gmail.com',
+    linkedin: 'https://www.linkedin.com/in/vishwa-rajadurai',
+    linkedinLabel: 'linkedin.com/in/vishwa-rajadurai',
+    /* Put your GitHub profile link here, e.g. 'https://github.com/yourname' */
+    github: 'https://github.com/vishwarajadurai-maker',
+    githubLabel: 'github.com/vishwarajadurai-maker',
+    /* Optional: if you have your own resume PDF, put it next to this file and set e.g. 'Vishwa_Rajadurai_Resume.pdf'.
+       Leave empty and the Download Resume button builds a PDF from the details on this page. */
+    resumeUrl: '',
+    phone: '9342661767',
+    location: 'Pudukkottai, Tamil Nadu, India'
+  };
+
+  var NAV = [
+    { id: 'about', label: 'About' }, { id: 'skills', label: 'Skills' }, { id: 'experience', label: 'Experience' },
+    { id: 'projects', label: 'Projects' }, { id: 'education', label: 'Education' },
+    { id: 'achievements', label: 'Achievements' }, { id: 'contact', label: 'Contact' }
+  ];
+  var SLIDES = [
+    { id: 'home', label: 'Home', nav: null },
+    { id: 'about', label: 'About', nav: 'about' },
+    { id: 'skills', label: 'Skills', nav: 'skills' },
+    { id: 'experience', label: 'Experience', nav: 'experience' },
+    { id: 'projects', label: 'Car Classification', nav: 'projects' },
+    { id: 'project-2', label: 'House Price', nav: 'projects' },
+    { id: 'project-3', label: 'Student Performance', nav: 'projects' },
+    { id: 'project-4', label: 'Bus Timing', nav: 'projects' },
+    { id: 'project-5', label: 'Students Chatbot', nav: 'projects' },
+    { id: 'education', label: 'Education', nav: 'education' },
+    { id: 'achievements', label: 'Achievements', nav: 'achievements' },
+    { id: 'contact', label: 'Contact', nav: 'contact' }
+  ];
+  var SLIDE_IDS = SLIDES.map(function (s) { return s.id; });
+
+  var INTERESTS = [
+    ['Machine Learning', 'Building models that learn from data to predict and classify.'],
+    ['Deep Learning', 'Neural network approaches to harder pattern-recognition problems.'],
+    ['Generative AI and LLMs', 'Prompt engineering and language-model applications that solve real tasks.']
+  ];
+  var SKILLS = [
+    ['Programming', ['Python']],
+    ['Machine Learning', ['Machine Learning', 'Deep Learning']],
+    ['Generative AI', ['Generative AI', 'Prompt Engineering', 'Large Language Models (LLM)']],
+    ['Language AI', ['Natural Language Processing (NLP)']],
+    ['Workflow Automation', ['n8n']]
+  ];
+  var EXPERIENCE = {
+    role: 'AI & ML Intern', company: 'SDL Creative Groups Private Limited', when: 'Jul 2026 to Nov 2026 · 5 months · Completed',
+    groups: [
+      ['AI and machine learning', [
+        'Applied machine learning and deep learning concepts in practical work.',
+        'Worked on natural language processing (NLP) use cases.']],
+      ['Generative AI', [
+        'Built LLM applications and applied prompt engineering.',
+        'Explored generative AI for practical solutions.']],
+      ['Programming and automation', [
+        'Wrote Python code for AI and ML tasks.',
+        'Automated workflows with n8n.']]
+    ]
+  };
+
+  var SVG_PORTRAIT = '<svg viewBox="0 0 340 425" role="img" aria-label="Initials VR"><defs><radialGradient id="pg" cx="50%" cy="30%" r="70%"><stop offset="0" stop-color="#3a3f9c" stop-opacity=".55"/><stop offset="1" stop-color="#0b1022" stop-opacity="0"/></radialGradient></defs><rect width="340" height="425" fill="url(#pg)"/><circle cx="170" cy="150" r="62" fill="#1a2150" stroke="#2c3774" stroke-width="1.5"/><path d="M52 390c8-84 58-122 118-122s110 38 118 122z" fill="#141b43" stroke="#2c3774" stroke-width="1.5"/><text x="170" y="164" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="44" fill="#b9b0ff">VR</text></svg>';
+
+  /* Sample-interface helpers (illustrative values only) */
+  function uiRow(label, val, cls) { return '<div class="ui-row"><span>' + label + '</span><b class="ui-val ' + (cls || '') + '">' + val + '</b></div>'; }
+  function uiBar(label, pct, top) { return '<div class="ui-bar' + (top ? ' top' : '') + '"><span>' + label + '</span><i><u style="width:' + pct + '%"></u></i><b>' + pct + '%</b></div>'; }
+  function uiBus(badge, label, val, cls) { return uiRow('<em class="ui-badge">' + badge + '</em>' + label, val, cls); }
+
+  var UI_CAR = '<div class="ui"><p class="ui-title">Car image</p><p class="ui-sub">Input: car_photo.jpg</p><div class="ui-drop">[ car image preview ]</div>'
+    + uiBar('Sedan', 87, true) + uiBar('SUV', 9) + uiBar('Hatchback', 4)
+    + '<p class="ui-cap">sample interface, predicted class</p></div>';
+  var UI_HOUSE = '<div class="ui"><p class="ui-title">Property details</p><p class="ui-sub">Input: sample property</p>'
+    + uiRow('Area', '1,200 sq ft') + uiRow('Bedrooms', '3') + uiRow('Location', 'Urban') + uiRow('Predicted price', '&#8377; 48.5 L', 'ok')
+    + '<p class="ui-cap">sample interface, predicted price</p></div>';
+  var UI_STUDENT = '<div class="ui"><p class="ui-title">Student details</p><p class="ui-sub">Input: sample student</p>'
+    + uiRow('Study hours / day', '4') + uiRow('Attendance', '88%') + uiRow('Previous score', '72') + uiRow('Predicted score', '74 / 100', 'ok')
+    + '<p class="ui-cap">sample interface, predicted performance</p></div>';
+  var UI_CHAT = '<div class="ui"><p class="ui-title">Students data chatbot</p><p class="ui-sub">Ask about the student data</p>'
+    + '<div class="ui-msg user">How many students scored above 80 in Maths?</div>'
+    + '<div class="ui-msg bot">12 students scored above 80 in Maths.</div>'
+    + '<div class="ui-msg user">Who has the lowest attendance?</div>'
+    + '<div class="ui-msg bot">Student ID 1042, with 61% attendance.</div>'
+    + '<p class="ui-cap">sample interface, chatbot answers</p></div>';
+  var UI_BUS = '<div class="ui"><p class="ui-title">Route 21</p><p class="ui-sub">Stop: Central Market</p>'
+    + '<div class="ui-route"><span class="ui-stop"><i></i>A</span><span class="ui-stop"><i></i>B</span><span class="ui-stop"><i></i>C</span><span class="ui-stop you"><i></i>You</span><span class="ui-stop end"><i></i>E</span></div>'
+    + uiBus('21A', 'Next bus', '4 min', 'ok') + uiBus('21B', 'Following bus', '11 min')
+    + '<p class="ui-cap">sample interface, predicted arrival</p></div>';
+
+  /* Fill in github / demo with your real links. An empty link shows the button as disabled. */
+  var PROJECTS = [
+    {
+      id: 'projects', n: 1, kicker: 'Image classification', title: 'Car Identification and Classification Model', ui: UI_CAR,
+      summary: 'Identifies a car from its image and classifies it into a category.',
+      facts: [
+        ['Problem', 'Sorting cars by hand from photos is slow and inconsistent.'],
+        ['Method', 'Trained a machine learning classifier on labelled car images to identify the car and assign its category.'],
+        ['Flow', 'Upload a car image, run the model, read the predicted class.'],
+        ['Results', 'Evaluated on a held-out test set. Best model: [accuracy = x%].']
+      ],
+      tags: ['Python', 'Machine Learning', 'Classification'],
+      github: '', demo: ''
+    },
+    {
+      id: 'project-2', n: 2, kicker: 'Price prediction', title: 'House Price Prediction Model', ui: UI_HOUSE,
+      summary: 'Predicts the price of a house from its property information.',
+      facts: [
+        ['Problem', 'House prices depend on many property features, so estimating a fair price by eye is unreliable.'],
+        ['Method', 'Trained a machine learning regression model on property information to predict the price.'],
+        ['Flow', 'Enter property details, run the model, read the predicted price.'],
+        ['Results', 'Evaluated on a held-out test set. Best model: [MAE = x].']
+      ],
+      tags: ['Python', 'Machine Learning', 'Regression'],
+      github: '', demo: ''
+    },
+    {
+      id: 'project-3', n: 3, kicker: 'Performance prediction', title: 'Student Performance Prediction Model', ui: UI_STUDENT,
+      summary: 'Predicts how a student is likely to perform from student data.',
+      facts: [
+        ['Problem', 'Students who may struggle are hard to spot before results arrive.'],
+        ['Method', 'Trained a machine learning model on student data to predict performance.'],
+        ['Flow', 'Enter student details, run the model, read the predicted performance.'],
+        ['Results', 'Evaluated on a held-out test set. Best model: [metric = x].']
+      ],
+      tags: ['Python', 'Machine Learning', 'Prediction'],
+      github: '', demo: ''
+    },
+    {
+      id: 'project-4', n: 4, kicker: 'Time-based prediction', title: 'Bus Timing Prediction Model', ui: UI_BUS,
+      summary: 'Predicts when a bus will reach a chosen stop. Users pick a route and a stop, see the buses currently available, and get a predicted arrival time for each.',
+      facts: [
+        ['Problem', 'Published timetables ignore traffic, time of day and stop delays, so riders wait without knowing when the bus really arrives.'],
+        ['Method', 'Built features from route, stop sequence, time of day and day of week, then trained a Random Forest regressor to predict arrival time at the selected stop.'],
+        ['Flow', 'Select route, select stop, view available buses, read predicted arrival times.'],
+        ['Results', 'Compared against a timetable baseline using MAE in minutes. Best model: [MAE = x min].']
+      ],
+      tags: ['Python', 'Random Forest', 'Scikit-learn', 'Pandas', 'NumPy'],
+      github: '', demo: ''
+    },
+    {
+      id: 'project-5', n: 5, kicker: 'Generative AI chatbot', title: 'Students Data Chatbot', ui: UI_CHAT,
+      summary: 'A chatbot that answers questions about student data in plain language.',
+      facts: [
+        ['Problem', 'Finding answers in student records means searching through tables by hand.'],
+        ['Method', 'Built a chatbot that takes a question in plain language and answers it from the student data, using an LLM and prompt engineering.'],
+        ['Flow', 'Ask a question, the chatbot reads the student data, read the answer.'],
+        ['Results', 'Tested with sample questions on the student data. [Add your result here].']
+      ],
+      tags: ['Python', 'LLM', 'Prompt Engineering'],
+      github: '', demo: ''
+    }
+  ];
+
+  var COURSES = ['Machine Learning', 'Deep Learning', 'Generative AI', 'NLP', 'LLMs', 'Prompt Engineering'];
+  var CERTS = [
+    ['Google Cybersecurity Certificate', 'Professional certification'],
+    ['Data Analytics Internship Certificate', 'Certification']
+  ];
+  var ACHIEVEMENTS = [
+    ['Five projects built', 'Four machine learning projects and a students data chatbot.'],
+    ['AI & ML internship completed', 'SDL Creative Groups Private Limited · 5 months.']
+  ];
+
+  /* ------------------------------------------------------------------
+     HOOKS
+  ------------------------------------------------------------------ */
+  var REDUCE = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function currentSlideIndex() {
+    var idx = 0, line = window.innerHeight * 0.4;
+    SLIDE_IDS.forEach(function (id, i) {
+      var el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= line) idx = i;
+    });
+    return idx;
+  }
+
+  function useActiveSlide() {
+    var s = useState(SLIDE_IDS[0]), active = s[0], setActive = s[1];
+    useEffect(function () {
+      function on() { setActive(SLIDE_IDS[currentSlideIndex()]); }
+      on();
+      window.addEventListener('scroll', on, { passive: true });
+      window.addEventListener('resize', on);
+      return function () { window.removeEventListener('scroll', on); window.removeEventListener('resize', on); };
+    }, []);
+    return active;
+  }
+
+  /* Moves to the next section every DELAY ms and stops as soon as the visitor takes over */
+  function useAutoScroll(delay) {
+    var a = useState(!REDUCE), on = a[0], setOn = a[1];
+    var c = useState(0), cycle = c[0], setCycle = c[1];
+    useEffect(function () {
+      if (!on) return;
+      var t2;
+      var t = setTimeout(function () {
+        var i = currentSlideIndex();
+        if (i >= SLIDE_IDS.length - 1) { setOn(false); return; }
+        document.getElementById(SLIDE_IDS[i + 1]).scrollIntoView({ behavior: REDUCE ? 'auto' : 'smooth', block: 'start' });
+        t2 = setTimeout(function () { setCycle(function (n) { return n + 1; }); }, 900);
+      }, delay);
+      return function () { clearTimeout(t); clearTimeout(t2); };
+    }, [on, cycle]);
+    useEffect(function () {
+      if (!on) return;
+      function stop(e) { if (e.target && e.target.closest && e.target.closest('.auto')) return; setOn(false); }
+      var evs = ['wheel', 'touchstart', 'keydown', 'pointerdown'];
+      evs.forEach(function (ev) { window.addEventListener(ev, stop, { passive: true }); });
+      return function () { evs.forEach(function (ev) { window.removeEventListener(ev, stop); }); };
+    }, [on]);
+    function toggle() {
+      if (!on && currentSlideIndex() >= SLIDE_IDS.length - 1) window.scrollTo({ top: 0, behavior: 'smooth' });
+      setOn(!on);
+    }
+    return { on: on, cycle: cycle, toggle: toggle };
+  }
+
+  /* ------------------------------------------------------------------
+     RESUME DOWNLOAD: uses PROFILE.resumeUrl when set, otherwise builds a
+     PDF from the data on this page.
+  ------------------------------------------------------------------ */
+  function saveBlob(blob, name) {
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = name; document.body.appendChild(a); a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+  }
+
+  function resumeFileName() { return PROFILE.name.replace(/\s+/g, '_') + '_Resume.pdf'; }
+
+  function buildResumeSections() {
+    var sec = [];
+    sec.push(['Summary', ['Aspiring AI/ML Engineer with a ' + PROFILE.degree + '. Applies machine learning, deep learning, generative AI, NLP and LLMs to build practical AI-powered solutions. Recently completed a five-month AI & ML internship.']]);
+    sec.push(['Experience', [EXPERIENCE.role + ' - ' + EXPERIENCE.company, EXPERIENCE.when].concat(
+      EXPERIENCE.groups.reduce(function (acc, g) { return acc.concat(g[1].map(function (b) { return '- ' + b; })); }, []))]);
+    sec.push(['Skills', SKILLS.map(function (g) { return g[0] + ': ' + g[1].join(', '); })]);
+    sec.push(['Projects', PROJECTS.reduce(function (acc, p) {
+      return acc.concat([p.title + ' (' + p.tags.join(', ') + ')', '- ' + p.summary]);
+    }, [])]);
+    sec.push(['Education', [PROFILE.degree, 'Mahath Amma Institute of Engineering and Technology', 'Academic year: 2023 - 2027', 'Focus: ' + COURSES.join(', ')]]);
+    sec.push(['Certification and achievements', CERTS.map(function (c) { return '- ' + c[0] + ' (' + c[1] + ')'; })
+      .concat(ACHIEVEMENTS.map(function (a) { return '- ' + a[0] + ': ' + a[1]; }))]);
+    return sec;
+  }
+
+  function downloadResume() {
+    if (window.RESUME_PDF_B64) {
+      try {
+        var bin = atob(window.RESUME_PDF_B64), bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        saveBlob(new Blob([bytes], { type: 'application/pdf' }), resumeFileName());
+        return;
+      } catch (e) { /* fall through to the other options */ }
+    }
+    if (PROFILE.resumeUrl) {
+      var a = document.createElement('a');
+      a.href = PROFILE.resumeUrl; a.download = resumeFileName(); a.target = '_blank'; a.rel = 'noopener';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      return;
+    }
+    var sections = buildResumeSections();
+    var contact = [PROFILE.email, PROFILE.phone, PROFILE.location, PROFILE.linkedin];
+    if (PROFILE.github) contact.push(PROFILE.github);
+    if (window.jspdf && window.jspdf.jsPDF) {
+      var doc = new window.jspdf.jsPDF({ unit: 'pt', format: 'a4' });
+      var W = doc.internal.pageSize.getWidth(), H = doc.internal.pageSize.getHeight(), M = 48, y = M, maxW = W - M * 2;
+      function room(n) { if (y + n > H - M) { doc.addPage(); y = M; } }
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(22); doc.text(PROFILE.name, M, y + 10); y += 28;
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(11); doc.setTextColor(90);
+      doc.text(PROFILE.role, M, y); y += 15;
+      doc.setFontSize(9.5);
+      doc.splitTextToSize(contact.join('  |  '), maxW).forEach(function (l) { doc.text(l, M, y); y += 13; });
+      doc.setTextColor(0); y += 6;
+      sections.forEach(function (sc) {
+        room(40);
+        doc.setFont('helvetica', 'bold'); doc.setFontSize(12); doc.text(sc[0].toUpperCase(), M, y);
+        y += 4; doc.setDrawColor(120); doc.line(M, y, W - M, y); y += 14;
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(10.5);
+        sc[1].forEach(function (line) {
+          doc.splitTextToSize(line, maxW).forEach(function (l) { room(15); doc.text(l, M, y); y += 14; });
+        });
+        y += 8;
+      });
+      doc.save(resumeFileName());
+      return;
+    }
+    /* Fallback if the PDF library could not load (for example, offline) */
+    var txt = PROFILE.name + '\n' + PROFILE.role + '\n' + contact.join(' | ') + '\n\n' +
+      sections.map(function (sc) { return sc[0].toUpperCase() + '\n' + sc[1].join('\n'); }).join('\n\n') + '\n';
+    saveBlob(new Blob([txt], { type: 'text/plain' }), resumeFileName().replace(/\.pdf$/, '.txt'));
+  }
+
+  function copyText(text, done) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta); done(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+    } else { fallback(); }
+  }
+
+  /* ------------------------------------------------------------------
+     3D BACKGROUND: a neural network tunnel. Layers of nodes sit along the
+     depth axis; the camera flies through them as the page scrolls.
+  ------------------------------------------------------------------ */
+  /* ------------------------------------------------------------------
+     AI WORLD: a miniature floating world drawn on top of the tunnel.
+     Machine Learning is the core island (training loop, k-means, random
+     forest). Deep Learning, Generative AI and Prompt Engineering float
+     around it, linked by moving signals. The island that matches the
+     section you are reading lights up.
+  ------------------------------------------------------------------ */
+  var WORLD_FOCUS = {
+    'home': ['ml'], 'about': ['ml'], 'skills': ['ml', 'dl'], 'experience': ['ml'],
+    'projects': ['ml'], 'project-2': ['ml'], 'project-3': ['ml', 'genai'], 'project-4': ['ml'], 'project-5': ['genai', 'prompt'],
+    'education': ['ml', 'dl'], 'achievements': ['genai', 'prompt'], 'contact': ['ml', 'dl', 'genai', 'prompt']
+  };
+
+  function createAIWorld(sprite) {
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(40, 1, 0.1, 200);
+    var CENTER = new THREE.Vector3(0.6, 2.0, -1.0);
+    var SURF = 0.15;
+    var D = 18, view = { nx: 0.38, ny: -0.08 }, focus = ['ml'], islands = {}, updaters = [];
+
+    scene.add(new THREE.AmbientLight(0x8090ff, 0.55));
+    var sun = new THREE.DirectionalLight(0xffffff, 0.6); sun.position.set(3, 6, 4); scene.add(sun);
+    var pl1 = new THREE.PointLight(0x8f7dff, 1.3, 18); pl1.position.set(0, 3, 2); scene.add(pl1);
+    var pl2 = new THREE.PointLight(0x4f7dff, 0.9, 16); pl2.position.set(4, 3, 0); scene.add(pl2);
+
+    var matBase = new THREE.MeshStandardMaterial({ color: 0x131d46, roughness: 0.85, metalness: 0.1, flatShading: true, emissive: 0x0a1030 });
+    var matRock = new THREE.MeshStandardMaterial({ color: 0x0c1334, roughness: 0.95, flatShading: true });
+
+    function ease(x) { return x * x * (3 - 2 * x); }
+    function clamp01(x) { return Math.max(0, Math.min(1, x)); }
+    function rr(c, x, y, w, h, r) {
+      c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+      c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+    }
+    function pointsMat(size, color, vc) {
+      return new THREE.PointsMaterial({ map: sprite, size: size, color: color, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true, vertexColors: !!vc });
+    }
+    function posGeo(arr) {
+      var g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(arr, 3));
+      return g;
+    }
+
+    function makeLabel(title, sub) {
+      var cv = document.createElement('canvas'); cv.width = 512; cv.height = 128;
+      var c = cv.getContext('2d');
+      c.fillStyle = 'rgba(7,10,26,0.88)'; rr(c, 4, 4, 504, 120, 28); c.fill();
+      c.strokeStyle = 'rgba(143,125,255,0.8)'; c.lineWidth = 3; c.stroke();
+      c.textAlign = 'center';
+      c.fillStyle = '#e9ecfa'; c.font = '600 36px "Bricolage Grotesque", "Segoe UI", sans-serif'; c.fillText(title, 256, 58);
+      c.fillStyle = '#9aa2c8'; c.font = '400 24px "JetBrains Mono", monospace'; c.fillText(sub, 256, 98);
+      var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, depthTest: false }));
+      sp.renderOrder = 10;
+      return sp;
+    }
+
+    function addIsland(key, r, x, y, z, rim, title, sub, labelY, labelW) {
+      var g = new THREE.Group(); g.position.set(x, y, z);
+      var top = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 0.92, 0.3, 6), matBase);
+      var under = new THREE.Mesh(new THREE.ConeGeometry(r * 0.92, r * 0.95, 6), matRock);
+      under.rotation.x = Math.PI; under.position.y = -0.15 - r * 0.475;
+      var edge = new THREE.LineSegments(new THREE.EdgesGeometry(top.geometry), new THREE.LineBasicMaterial({ color: rim, transparent: true, opacity: 0.7 }));
+      var label = makeLabel(title, sub);
+      label.position.set(0, labelY, 0); label.scale.set(labelW, labelW / 4, 1);
+      g.add(top); g.add(under); g.add(edge); g.add(label);
+      scene.add(g);
+      islands[key] = { g: g, y0: y, ph: Math.random() * 6.28, rim: edge, label: label, lw: labelW, hl: 0.5 };
+      return g;
+    }
+
+    /* ---------- Machine Learning island (the core) ---------- */
+    (function () {
+      var g = addIsland('ml', 2.5, 0, 0, 0, 0x8f7dff, 'MACHINE LEARNING', 'core focus', 2.5, 3.4);
+      var i, k, a;
+
+      /* k-means: three clusters, centroids slide to the cluster centres */
+      var centers = [[-1.4, 0.65, -0.7], [-0.5, 0.95, -1.5], [-1.6, 0.55, 0.45]];
+      var starts = [[0.7, 0.3, 0.5], [-0.6, -0.1, 0.6], [0.5, 0.2, -0.6]];
+      var cols = [[0.56, 0.49, 1], [0.31, 0.49, 1], [0.37, 0.84, 0.64]];
+      var N = 150, cpos = new Float32Array(N * 3), ccol = new Float32Array(N * 3);
+      for (i = 0; i < N; i++) {
+        k = i % 3;
+        for (a = 0; a < 3; a++) { cpos[i * 3 + a] = centers[k][a] + (Math.random() + Math.random() + Math.random() - 1.5) * 0.45; ccol[i * 3 + a] = cols[k][a]; }
+      }
+      var cg = posGeo(cpos); cg.setAttribute('color', new THREE.BufferAttribute(ccol, 3));
+      g.add(new THREE.Points(cg, pointsMat(0.1, 0xffffff, true)));
+      var cenPos = new Float32Array(9), cenCol = new Float32Array(9);
+      for (k = 0; k < 3; k++) for (a = 0; a < 3; a++) cenCol[k * 3 + a] = Math.min(1, cols[k][a] + 0.35);
+      var cenGeo = posGeo(cenPos); cenGeo.setAttribute('color', new THREE.BufferAttribute(cenCol, 3));
+      g.add(new THREE.Points(cenGeo, pointsMat(0.34, 0xffffff, true)));
+
+      /* Linear regression: the fitted line learns the data */
+      var reg = new THREE.Group(); reg.position.set(0.5, SURF + 0.05, 0.8); g.add(reg);
+      reg.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 1.15, 0), new THREE.Vector3(0, 0, 0), new THREE.Vector3(1.7, 0, 0)]), new THREE.LineBasicMaterial({ color: 0x4a5799 })));
+      var M = 34, rpos = new Float32Array(M * 3);
+      for (i = 0; i < M; i++) {
+        var rx = 0.08 + Math.random() * 1.5;
+        rpos[i * 3] = rx; rpos[i * 3 + 1] = Math.max(0.03, 0.15 + 0.62 * rx + (Math.random() - 0.5) * 0.3); rpos[i * 3 + 2] = 0;
+      }
+      reg.add(new THREE.Points(posGeo(rpos), pointsMat(0.12, 0xa99bff)));
+      var fitPos = new Float32Array(6), fitGeo = posGeo(fitPos);
+      reg.add(new THREE.Line(fitGeo, new THREE.LineBasicMaterial({ color: 0x7fa0ff })));
+
+      /* Loss curve panel */
+      var lossG = new THREE.Group(); lossG.position.set(-0.1, SURF + 0.5, -1.7); lossG.rotation.y = 0.2; g.add(lossG);
+      lossG.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(1.3, 0, 0), new THREE.Vector3(1.3, 0.8, 0), new THREE.Vector3(0, 0.8, 0)]), new THREE.LineBasicMaterial({ color: 0x2c3774 })));
+      var LOSSN = 40, lpos = new Float32Array(LOSSN * 3);
+      for (i = 0; i < LOSSN; i++) { var s = i / (LOSSN - 1); lpos[i * 3] = 0.06 + 1.18 * s; lpos[i * 3 + 1] = 0.07 + 0.65 * Math.exp(-3.2 * s); lpos[i * 3 + 2] = 0; }
+      var lossGeo = posGeo(lpos);
+      lossG.add(new THREE.Line(lossGeo, new THREE.LineBasicMaterial({ color: 0x5fd6a4 })));
+
+      /* Random forest: trees light up in turn as they cast their votes */
+      var tp = [[0, 0], [0.5, 0.25], [-0.4, 0.4], [0.3, -0.5], [-0.25, -0.3]];
+      var leafMats = [];
+      var trunkMat = new THREE.MeshStandardMaterial({ color: 0x2a3263, roughness: 0.9, flatShading: true });
+      for (i = 0; i < tp.length; i++) {
+        var tree = new THREE.Group(); tree.position.set(1.65 + tp[i][0], SURF, -0.8 + tp[i][1]); g.add(tree);
+        var trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 0.24, 5), trunkMat); trunk.position.y = 0.12; tree.add(trunk);
+        var lm = new THREE.MeshStandardMaterial({ color: 0x1d6b57, emissive: 0x5fd6a4, emissiveIntensity: 0.2, flatShading: true, roughness: 0.7 });
+        leafMats.push(lm);
+        var leaf = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.5, 5), lm); leaf.position.y = 0.45; tree.add(leaf);
+        var leaf2 = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.36, 5), lm); leaf2.position.y = 0.72; tree.add(leaf2);
+      }
+
+      /* Training readout */
+      var hv = document.createElement('canvas'); hv.width = 256; hv.height = 64;
+      var hc = hv.getContext('2d'), hudTex = new THREE.CanvasTexture(hv);
+      var hud = new THREE.Sprite(new THREE.SpriteMaterial({ map: hudTex, transparent: true, depthWrite: false, depthTest: false }));
+      hud.position.set(0.9, SURF + 1.5, 0.8); hud.scale.set(1.8, 0.45, 1); hud.renderOrder = 10; g.add(hud);
+      function drawHud(ep, loss) {
+        hc.clearRect(0, 0, 256, 64);
+        hc.fillStyle = 'rgba(7,10,26,0.88)'; rr(hc, 2, 2, 252, 60, 14); hc.fill();
+        hc.strokeStyle = 'rgba(95,214,164,0.6)'; hc.lineWidth = 2; hc.stroke();
+        hc.font = '500 22px "JetBrains Mono", monospace'; hc.textAlign = 'left';
+        hc.fillStyle = '#9aa2c8'; hc.fillText('epoch ' + (ep < 10 ? '0' : '') + ep, 14, 39);
+        hc.fillStyle = '#5fd6a4'; hc.fillText('loss ' + loss.toFixed(2), 132, 39);
+        hudTex.needsUpdate = true;
+      }
+      var lastEp = -1;
+
+      updaters.push(function (t) {
+        var u = Math.min(1, (t % 7000) / 6000), e = ease(u), j;
+        for (j = 0; j < 3; j++) {
+          cenPos[j * 3] = centers[j][0] + starts[j][0] * (1 - e);
+          cenPos[j * 3 + 1] = centers[j][1] + starts[j][1] * (1 - e);
+          cenPos[j * 3 + 2] = centers[j][2] + starts[j][2] * (1 - e);
+        }
+        cenGeo.attributes.position.needsUpdate = true;
+        var m = -0.25 + 0.87 * e, b = 0.95 - 0.8 * e;
+        fitPos[1] = Math.max(0, Math.min(1.15, b));
+        fitPos[3] = 1.7; fitPos[4] = Math.max(0, Math.min(1.15, b + m * 1.7));
+        fitGeo.attributes.position.needsUpdate = true;
+        lossGeo.setDrawRange(0, Math.max(2, Math.floor(u * LOSSN)));
+        for (j = 0; j < leafMats.length; j++) leafMats[j].emissiveIntensity = 0.12 + 0.88 * Math.max(0, Math.sin(t * 0.0021 + j * 1.25));
+        var ep = Math.floor(u * 60);
+        if (ep !== lastEp) { lastEp = ep; drawHud(ep, 0.06 + 0.9 * Math.exp(-3.2 * u)); }
+      });
+    })();
+
+    /* ---------- Deep Learning island: forward pass, then backpropagation ---------- */
+    (function () {
+      var g = addIsland('dl', 1.5, 4.7, 0.9, -1.0, 0x4f7dff, 'DEEP LEARNING', 'neural networks', 2.3, 2.7);
+      var counts = [3, 5, 5, 2], npos = [], layerOf = [], li, k, base = SURF + 0.95;
+      for (li = 0; li < counts.length; li++) {
+        for (k = 0; k < counts[li]; k++) { npos.push(-1.0 + li * 0.67, base + (k - (counts[li] - 1) / 2) * 0.3, 0); layerOf.push(li); }
+      }
+      var total = layerOf.length, edges = [], outs = [], ins = [], n, m, first = [], last = [];
+      for (n = 0; n < total; n++) { outs.push([]); ins.push([]); }
+      for (n = 0; n < total; n++) for (m = 0; m < total; m++) {
+        if (layerOf[m] === layerOf[n] + 1) { edges.push([n, m]); outs[n].push(edges.length - 1); ins[m].push(edges.length - 1); }
+      }
+      edges.forEach(function (e, idx) { if (layerOf[e[0]] === 0) first.push(idx); if (layerOf[e[1]] === counts.length - 1) last.push(idx); });
+      var lp = new Float32Array(edges.length * 6);
+      edges.forEach(function (e, idx) { for (var d = 0; d < 3; d++) { lp[idx * 6 + d] = npos[e[0] * 3 + d]; lp[idx * 6 + 3 + d] = npos[e[1] * 3 + d]; } });
+      g.add(new THREE.LineSegments(posGeo(lp), new THREE.LineBasicMaterial({ color: 0x6f86ff, transparent: true, opacity: 0.35 })));
+      g.add(new THREE.Points(posGeo(new Float32Array(npos)), pointsMat(0.26, 0x9db6ff)));
+      var P = 16, pulses = [], pp = new Float32Array(P * 3), pg = posGeo(pp), pm = pointsMat(0.3, 0xcfc6ff);
+      g.add(new THREE.Points(pg, pm));
+      var mode = 0;
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+      function reset() { pulses = []; for (var i = 0; i < P; i++) pulses.push({ e: pick(mode === 1 ? first : last), t: Math.random(), s: 0.0007 + Math.random() * 0.0004 }); }
+      updaters.push(function (t, dt) {
+        var phase = (t % 7000) / 7000, md = phase < 0.5 ? 1 : -1, i;
+        if (md !== mode) { mode = md; pm.color.setHex(mode === 1 ? 0xcfc6ff : 0xff8fb1); reset(); }
+        for (i = 0; i < P; i++) {
+          var p = pulses[i];
+          p.t += dt * p.s;
+          if (p.t >= 1) {
+            p.t = 0;
+            if (mode === 1) { var o = outs[edges[p.e][1]]; p.e = o.length ? pick(o) : pick(first); }
+            else { var inn = ins[edges[p.e][0]]; p.e = inn.length ? pick(inn) : pick(last); }
+          }
+          var a = edges[p.e][mode === 1 ? 0 : 1] * 3, b = edges[p.e][mode === 1 ? 1 : 0] * 3;
+          pp[i * 3] = npos[a] + (npos[b] - npos[a]) * p.t;
+          pp[i * 3 + 1] = npos[a + 1] + (npos[b + 1] - npos[a + 1]) * p.t;
+          pp[i * 3 + 2] = npos[a + 2] + (npos[b + 2] - npos[a + 2]) * p.t;
+        }
+        pg.attributes.position.needsUpdate = true;
+      });
+    })();
+
+    /* ---------- Generative AI island: tokens are generated one by one, attention links them ---------- */
+    (function () {
+      var g = addIsland('genai', 1.5, 3.2, 3.5, -3.0, 0xb58cff, 'GENERATIVE AI', 'LLMs and transformers', 2.3, 2.7);
+      var core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.5, 1), new THREE.MeshBasicMaterial({ color: 0xa99bff, wireframe: true, transparent: true, opacity: 0.85 }));
+      var inner = new THREE.Mesh(new THREE.IcosahedronGeometry(0.2, 0), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+      core.position.set(0, SURF + 0.95, -0.2); inner.position.copy(core.position);
+      var glow = new THREE.Points(posGeo(new Float32Array([0, SURF + 0.95, -0.2])), pointsMat(1.7, 0x8f7dff));
+      glow.material.opacity = 0.6;
+      g.add(core); g.add(inner); g.add(glow);
+      var n = 7, toks = [], i, j;
+      for (i = 0; i < n; i++) {
+        var mat = new THREE.MeshStandardMaterial({ color: 0x1b2560, emissive: 0x8f7dff, emissiveIntensity: 0.8, flatShading: true });
+        var box = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.22, 0.22), mat);
+        box.position.set(-0.9 + i * 0.3, SURF + 0.14, 0.85); box.scale.set(0.001, 0.001, 0.001);
+        g.add(box); toks.push({ box: box, mat: mat, v: 0 });
+      }
+      var arcs = [];
+      for (i = 1; i < n; i++) for (j = i - 1; j >= Math.max(0, i - 3); j--) {
+        var pa = toks[j].box.position, pb = toks[i].box.position, lift = 0.35 + 0.12 * (i - j);
+        var curve = new THREE.QuadraticBezierCurve3(new THREE.Vector3(pa.x, pa.y + 0.14, pa.z), new THREE.Vector3((pa.x + pb.x) / 2, pa.y + lift + 0.2, pa.z), new THREE.Vector3(pb.x, pb.y + 0.14, pb.z));
+        var ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(curve.getPoints(16)), new THREE.LineBasicMaterial({ color: 0xc2b6ff, transparent: true, opacity: 0, depthWrite: false }));
+        g.add(ln); arcs.push({ ln: ln, i: i, j: j });
+      }
+      updaters.push(function (t) {
+        var tt = t % 6500, k;
+        for (k = 0; k < n; k++) {
+          var v = ease(clamp01((tt - k * 480) / 320));
+          if (tt > 5200) v *= 1 - clamp01((tt - 5200) / 800);
+          toks[k].v = v;
+          toks[k].box.scale.set(v + 0.001, v + 0.001, v + 0.001);
+          toks[k].mat.emissiveIntensity = 0.35 + 0.65 * v;
+        }
+        for (k = 0; k < arcs.length; k++) {
+          var A = arcs[k];
+          A.ln.material.opacity = Math.min(toks[A.i].v, toks[A.j].v) * (0.3 + 0.3 * Math.sin(t * 0.004 + A.i));
+        }
+        core.rotation.y = t * 0.0006; core.rotation.x = t * 0.0004;
+        var s = 1 + 0.12 * Math.sin(t * 0.003);
+        inner.scale.set(s, s, s);
+      });
+    })();
+
+    /* ---------- Prompt Engineering island: a prompt is typed, the model answers ---------- */
+    (function () {
+      var g = addIsland('prompt', 1.4, -3.6, 3.0, -2.4, 0x5fd6a4, 'PROMPT ENGINEERING', 'talking to models', 2.8, 2.8);
+      var cv = document.createElement('canvas'); cv.width = 512; cv.height = 320;
+      var c = cv.getContext('2d'), tex = new THREE.CanvasTexture(cv);
+      var panel = new THREE.Mesh(new THREE.PlaneGeometry(2.5, 1.56), new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.DoubleSide }));
+      panel.position.set(0, SURF + 1.15, 0.1); panel.rotation.y = 0.18; g.add(panel);
+      var frame = new THREE.LineSegments(new THREE.EdgesGeometry(panel.geometry), new THREE.LineBasicMaterial({ color: 0x5fd6a4, transparent: true, opacity: 0.7 }));
+      frame.position.copy(panel.position); frame.rotation.copy(panel.rotation); g.add(frame);
+      var LINES = [['system', '#8f7dff', 'You are a helpful ML tutor.'], ['user', '#6f95ff', 'Explain overfitting in two lines.'], ['assistant', '#5fd6a4', 'Overfitting is when a model memorises noise in the training data and fails on new data. Use regularisation and validation.']];
+      function wrap(text, max) {
+        var words = text.split(' '), rows = [], cur = '';
+        words.forEach(function (w) { if ((cur + ' ' + w).trim().length > max) { rows.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); });
+        if (cur) rows.push(cur);
+        return rows;
+      }
+      var wrapped = LINES.map(function (l) { return wrap(l[2], 40); });
+      var totalChars = LINES.reduce(function (s, l) { return s + l[2].length; }, 0);
+      var lastKey = '';
+      function draw(chars, cursor) {
+        c.fillStyle = '#070a1a'; c.fillRect(0, 0, 512, 320);
+        c.strokeStyle = '#222c58'; c.lineWidth = 2; c.strokeRect(1, 1, 510, 318);
+        ['#ff6b81', '#ffc76b', '#5fd6a4'].forEach(function (col, i) { c.fillStyle = col; c.beginPath(); c.arc(22 + i * 18, 20, 5, 0, 6.283); c.fill(); });
+        c.fillStyle = '#5b6490'; c.font = '13px monospace'; c.textAlign = 'left'; c.fillText('prompt.txt', 90, 25);
+        var y = 58, left = chars, endX = 18, endY = y;
+        c.font = '15px "JetBrains Mono", monospace';
+        LINES.forEach(function (l, li) {
+          c.fillStyle = l[1]; c.fillText(l[0] + ':', 18, y); y += 21;
+          wrapped[li].forEach(function (row) {
+            var nn = Math.max(0, Math.min(row.length, left));
+            c.fillStyle = '#e9ecfa'; c.fillText(row.slice(0, nn), 18, y);
+            if (left > 0 && left <= row.length + 1) { endX = 18 + c.measureText(row.slice(0, nn)).width; endY = y; }
+            left -= row.length + 1; y += 20;
+          });
+          y += 8;
+        });
+        if (cursor) { c.fillStyle = '#5fd6a4'; c.fillRect(endX + 2, endY - 12, 8, 15); }
+        tex.needsUpdate = true;
+      }
+      updaters.push(function (t) {
+        var tt = t % 9000, chars = Math.min(totalChars, Math.floor(tt / 1000 * 34));
+        var cursor = Math.floor(t / 450) % 2 === 0, key = chars + ':' + cursor;
+        if (key !== lastKey) { lastKey = key; draw(chars, cursor); }
+      });
+    })();
+
+    /* ---------- Signals travelling between the islands (ML to DL to GenAI to Prompt) ---------- */
+    function addLink(a, b, lift, phase) {
+      var mid = new THREE.Vector3((a.x + b.x) / 2, Math.max(a.y, b.y) + lift, (a.z + b.z) / 2);
+      var curve = new THREE.QuadraticBezierCurve3(a, mid, b);
+      scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(curve.getPoints(40)), new THREE.LineBasicMaterial({ color: 0x6f7dff, transparent: true, opacity: 0.4 })));
+      var arr = new Float32Array(9), geo = posGeo(arr);
+      scene.add(new THREE.Points(geo, pointsMat(0.4, 0xcfc6ff)));
+      var tmp = new THREE.Vector3();
+      updaters.push(function (t) {
+        for (var i = 0; i < 3; i++) { curve.getPoint(((t * 0.00018 + phase + i / 3) % 1 + 1) % 1, tmp); arr[i * 3] = tmp.x; arr[i * 3 + 1] = tmp.y; arr[i * 3 + 2] = tmp.z; }
+        geo.attributes.position.needsUpdate = true;
+      });
+    }
+    addLink(new THREE.Vector3(1.9, 0.7, -0.2), new THREE.Vector3(3.6, 1.5, -0.9), 0.8, 0);
+    addLink(new THREE.Vector3(4.7, 2.0, -1.0), new THREE.Vector3(3.2, 4.2, -3.0), 0.6, 0.3);
+    addLink(new THREE.Vector3(3.2, 4.2, -3.0), new THREE.Vector3(-3.6, 3.8, -2.4), 1.1, 0.6);
+
+    /* ---------- public API ---------- */
+    return {
+      resize: function (w, h) {
+        var asp = w / h, f;
+        if (asp > 1.2) { f = 0.5; view.nx = 0.38; view.ny = -0.08; }
+        else if (asp > 0.8) { f = 0.7; view.nx = 0.15; view.ny = -0.2; }
+        else { f = 0.92; view.nx = 0; view.ny = -0.42; }
+        D = 11.2 / (f * 0.728 * asp);
+        camera.aspect = asp;
+        camera.setViewOffset(w, h, -view.nx * w / 2, view.ny * h / 2, w, h);
+        camera.updateProjectionMatrix();
+      },
+      setFocus: function (keys) { focus = keys || ['ml']; },
+      update: function (t, dt, mx, my) {
+        var az = Math.sin(t * 0.00012) * 0.22 + mx * 0.15, el = 0.32 - my * 0.06;
+        camera.position.set(CENTER.x + D * Math.sin(az) * Math.cos(el), CENTER.y + D * Math.sin(el), CENTER.z + D * Math.cos(az) * Math.cos(el));
+        camera.lookAt(CENTER);
+        var k = dt ? Math.min(1, dt * 0.004) : 1;
+        Object.keys(islands).forEach(function (key) {
+          var I = islands[key];
+          I.g.position.y = I.y0 + Math.sin(t * 0.0008 + I.ph) * 0.12;
+          var target = focus.indexOf(key) >= 0 ? 1 : (key === 'ml' ? 0.75 : 0.35);
+          I.hl += (target - I.hl) * k;
+          I.rim.material.opacity = 0.3 + 0.65 * I.hl;
+          I.label.material.opacity = 0.45 + 0.55 * I.hl;
+          var sc = 1 + 0.1 * I.hl;
+          I.label.scale.set(I.lw * sc, I.lw / 4 * sc, 1);
+        });
+        for (var i = 0; i < updaters.length; i++) updaters[i](t, dt);
+      },
+      render: function (renderer) { renderer.render(scene, camera); },
+      dispose: function () {
+        scene.traverse(function (o) {
+          if (o.geometry) o.geometry.dispose();
+          if (o.material) { if (o.material.map) o.material.map.dispose(); o.material.dispose(); }
+        });
+      }
+    };
+  }
+
+  function Background3D() {
+    var ref = useRef(null);
+    var flashRef = useRef(null);
+    useEffect(function () {
+      var canvas = ref.current;
+      var flashEl = flashRef.current;
+      if (!canvas || !window.THREE) return;
+      var renderer;
+      try {
+        renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'low-power' });
+      } catch (e) { canvas.style.display = 'none'; return; }
+      renderer.setClearColor(0x000000, 0);
+      renderer.autoClear = false;
+
+      var scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0x05060c, 0.04);
+      var camera = new THREE.PerspectiveCamera(58, 1, 0.1, 140);
+      var group = new THREE.Group();
+      scene.add(group);
+
+      var sprite = (function () {
+        var cv = document.createElement('canvas'); cv.width = cv.height = 64;
+        var g = cv.getContext('2d');
+        var gr = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+        gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,0.55)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+        g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+        return new THREE.CanvasTexture(cv);
+      })();
+
+      var world = createAIWorld(sprite);
+      var lastFocus = 0;
+      var SPACING = 6;
+      var W = 0, H = 0, layersN = 8, pos = null, edges = [], outs = [], pulses = [], pulsePos = null, pulseGeo = null;
+      var perLayer = 9, MAXSEG = 280, nextStrike = 0, shake = { x: 0, y: 0 }, bolt = { on: false, t: 0, life: 700 };
+      var boltGeo = null, boltLines = null, boltPtsGeo = null, boltPts = null, boltPos = null, boltPtsPos = null;
+      var camZ = 7, targetZ = 7, mx = 0, my = 0, scrollP = 0, raf = 0, last = 0, spin = 0;
+
+      function clearGroup() {
+        group.children.slice().forEach(function (o) {
+          group.remove(o);
+          if (o.geometry) o.geometry.dispose();
+          if (o.material) o.material.dispose();
+        });
+      }
+
+      function build() {
+        clearGroup();
+        W = window.innerWidth; H = window.innerHeight;
+        var mobile = W < 640;
+        layersN = mobile ? 7 : 10;
+        var per = Math.max(9, Math.min(24, Math.round((W * H) / 80000)));
+        var total = layersN * per;
+        perLayer = per;
+        var aspect = Math.max(0.6, Math.min(1.5, W / H));
+        pos = new Float32Array(total * 3);
+        var k, l, i;
+        for (l = 0; l < layersN; l++) {
+          for (k = 0; k < per; k++) {
+            i = l * per + k;
+            var ang = Math.random() * Math.PI * 2;
+            var r = 3.2 + Math.random() * 7;
+            pos[i * 3] = Math.cos(ang) * r * aspect * 1.25;
+            pos[i * 3 + 1] = Math.sin(ang) * r * 0.8;
+            pos[i * 3 + 2] = -l * SPACING + (Math.random() - 0.5) * 1.6;
+          }
+        }
+        edges = []; outs = [];
+        for (i = 0; i < total; i++) outs.push([]);
+        for (l = 0; l < layersN - 1; l++) {
+          for (k = 0; k < per; k++) {
+            var a = l * per + k, cand = [];
+            for (var m = 0; m < per; m++) {
+              var b = (l + 1) * per + m;
+              var dx = pos[a * 3] - pos[b * 3], dy = pos[a * 3 + 1] - pos[b * 3 + 1];
+              cand.push([dx * dx + dy * dy, b]);
+            }
+            cand.sort(function (p, q) { return p[0] - q[0]; });
+            for (var c = 0; c < 3; c++) { edges.push([a, cand[c][1]]); outs[a].push(edges.length - 1); }
+          }
+        }
+        var lp = new Float32Array(edges.length * 6);
+        edges.forEach(function (e, n) {
+          lp[n * 6] = pos[e[0] * 3]; lp[n * 6 + 1] = pos[e[0] * 3 + 1]; lp[n * 6 + 2] = pos[e[0] * 3 + 2];
+          lp[n * 6 + 3] = pos[e[1] * 3]; lp[n * 6 + 4] = pos[e[1] * 3 + 1]; lp[n * 6 + 5] = pos[e[1] * 3 + 2];
+        });
+        var lg = new THREE.BufferGeometry();
+        lg.setAttribute('position', new THREE.BufferAttribute(lp, 3));
+        group.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: 0x6f7dff, transparent: true, opacity: 0.2, blending: THREE.AdditiveBlending, depthWrite: false })));
+
+        var ng = new THREE.BufferGeometry();
+        ng.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+        group.add(new THREE.Points(ng, new THREE.PointsMaterial({ map: sprite, size: mobile ? 0.42 : 0.36, color: 0xa99bff, transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true })));
+
+        var pc = mobile ? 20 : 32;
+        pulses = []; pulsePos = new Float32Array(pc * 3);
+        for (i = 0; i < pc; i++) pulses.push({ e: Math.floor(Math.random() * edges.length), t: Math.random(), s: 0.0004 + Math.random() * 0.0003 });
+        pulseGeo = new THREE.BufferGeometry();
+        pulseGeo.setAttribute('position', new THREE.BufferAttribute(pulsePos, 3));
+        group.add(new THREE.Points(pulseGeo, new THREE.PointsMaterial({ map: sprite, size: 0.7, color: 0xe3dcff, transparent: true, opacity: 1, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true })));
+        updatePulses(0);
+
+        /* Lightning: a jagged bolt (lines) plus glowing points along it, redrawn on every strike */
+        bolt.on = false;
+        boltPos = new Float32Array(MAXSEG * 6);
+        boltGeo = new THREE.BufferGeometry();
+        boltGeo.setAttribute('position', new THREE.BufferAttribute(boltPos, 3));
+        boltGeo.setDrawRange(0, 0);
+        boltLines = new THREE.LineSegments(boltGeo, new THREE.LineBasicMaterial({ color: 0xece7ff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }));
+        boltLines.frustumCulled = false;
+        group.add(boltLines);
+        boltPtsPos = new Float32Array(MAXSEG * 3);
+        boltPtsGeo = new THREE.BufferGeometry();
+        boltPtsGeo.setAttribute('position', new THREE.BufferAttribute(boltPtsPos, 3));
+        boltPtsGeo.setDrawRange(0, 0);
+        boltPts = new THREE.Points(boltPtsGeo, new THREE.PointsMaterial({ map: sprite, size: 1.0, color: 0xa99bff, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: true, fog: false }));
+        boltPts.frustumCulled = false;
+        group.add(boltPts);
+
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+        renderer.setSize(W, H, false);
+        world.resize(W, H);
+        camera.aspect = W / H;
+        camera.updateProjectionMatrix();
+        computeScroll();
+      }
+
+      function updatePulses(dt) {
+        for (var i = 0; i < pulses.length; i++) {
+          var p = pulses[i];
+          p.t += dt * p.s;
+          if (p.t >= 1) {
+            var b = edges[p.e][1], nxt = outs[b];
+            p.e = nxt && nxt.length ? nxt[Math.floor(Math.random() * nxt.length)] : Math.floor(Math.random() * Math.floor(edges.length / layersN));
+            p.t = 0;
+          }
+          var e = edges[p.e], a = e[0] * 3, bb = e[1] * 3;
+          pulsePos[i * 3] = pos[a] + (pos[bb] - pos[a]) * p.t;
+          pulsePos[i * 3 + 1] = pos[a + 1] + (pos[bb + 1] - pos[a + 1]) * p.t;
+          pulsePos[i * 3 + 2] = pos[a + 2] + (pos[bb + 2] - pos[a + 2]) * p.t;
+        }
+        pulseGeo.attributes.position.needsUpdate = true;
+      }
+
+      function setBolt(v) {
+        boltLines.material.opacity = Math.min(1, v * 1.2);
+        boltPts.material.opacity = Math.min(1, v);
+        if (flashEl) flashEl.style.opacity = (v * 0.75).toFixed(3);
+        shake.x = (Math.random() - 0.5) * 0.5 * v;
+        shake.y = (Math.random() - 0.5) * 0.35 * v;
+      }
+
+      /* Picks a node a few layers ahead of the camera and lets the bolt run forward through the network, sometimes forking */
+      function strike(now) {
+        var l0 = Math.max(0, Math.min(layersN - 3, Math.ceil((3 - camZ) / SPACING)));
+        var start = (l0 + Math.floor(Math.random() * 2)) * perLayer + Math.floor(Math.random() * perLayer);
+        var segs = 0, pts = 0;
+        function jag(a, b) {
+          var ax = pos[a * 3], ay = pos[a * 3 + 1], az = pos[a * 3 + 2];
+          var bx = pos[b * 3], by = pos[b * 3 + 1], bz = pos[b * 3 + 2];
+          var len = Math.sqrt((bx - ax) * (bx - ax) + (by - ay) * (by - ay) + (bz - az) * (bz - az));
+          var jt = len * 0.07, n = 7, px = ax, py = ay, pz = az;
+          for (var i = 1; i <= n && segs < MAXSEG; i++) {
+            var t = i / n, cx = ax + (bx - ax) * t, cy = ay + (by - ay) * t, cz = az + (bz - az) * t;
+            if (i < n) { cx += (Math.random() - 0.5) * jt * 2; cy += (Math.random() - 0.5) * jt * 2; cz += (Math.random() - 0.5) * jt * 2; }
+            boltPos[segs * 6] = px; boltPos[segs * 6 + 1] = py; boltPos[segs * 6 + 2] = pz;
+            boltPos[segs * 6 + 3] = cx; boltPos[segs * 6 + 4] = cy; boltPos[segs * 6 + 5] = cz;
+            boltPtsPos[pts * 3] = cx; boltPtsPos[pts * 3 + 1] = cy; boltPtsPos[pts * 3 + 2] = cz;
+            segs++; pts++; px = cx; py = cy; pz = cz;
+          }
+        }
+        function walk(node, depth, hops) {
+          for (var h = 0; h < hops; h++) {
+            var o = outs[node];
+            if (!o || !o.length) return;
+            var b = edges[o[Math.floor(Math.random() * o.length)]][1];
+            jag(node, b);
+            if (depth < 2 && Math.random() < 0.3) walk(node, depth + 1, 2 + Math.floor(Math.random() * 2));
+            node = b;
+          }
+        }
+        walk(start, 0, 4 + Math.floor(Math.random() * 3));
+        boltGeo.setDrawRange(0, segs * 2);
+        boltPtsGeo.setDrawRange(0, pts);
+        boltGeo.attributes.position.needsUpdate = true;
+        boltPtsGeo.attributes.position.needsUpdate = true;
+
+        group.updateMatrixWorld();
+        var v = new THREE.Vector3(pos[start * 3], pos[start * 3 + 1], pos[start * 3 + 2]).applyMatrix4(group.matrixWorld).project(camera);
+        var fx = Math.max(8, Math.min(92, (v.x * 0.5 + 0.5) * 100));
+        var fy = Math.max(8, Math.min(92, (-v.y * 0.5 + 0.5) * 100));
+        if (flashEl) { flashEl.style.setProperty('--fx', fx + '%'); flashEl.style.setProperty('--fy', fy + '%'); }
+
+        bolt.on = true; bolt.t = 0; bolt.life = 600 + Math.random() * 250;
+        nextStrike = now + bolt.life + (Math.random() < 0.3 ? 120 : 2000 + Math.random() * 3200);
+      }
+
+      function updateBolt(now, dt) {
+        if (!bolt.on && now > nextStrike) strike(now);
+        if (!bolt.on) return;
+        bolt.t += dt;
+        var u = bolt.t / bolt.life;
+        if (u >= 1) { bolt.on = false; setBolt(0); return; }
+        setBolt(Math.max(0, Math.exp(-2.6 * u) * (0.62 + 0.38 * Math.sin(u * 46))));
+      }
+
+      function computeScroll() {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        scrollP = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        targetZ = 7 - scrollP * (layersN - 1) * SPACING * 0.9;
+      }
+
+      function frame(now) {
+        var dt = Math.min(now - last, 60); last = now;
+        camZ += (targetZ - camZ) * 0.05;
+        camera.position.x += (mx * 0.8 - camera.position.x) * 0.04;
+        camera.position.y += (-my * 0.5 - camera.position.y) * 0.04;
+        camera.position.z = camZ;
+        camera.lookAt(camera.position.x * 0.4 + shake.x, camera.position.y * 0.4 + shake.y, camZ - 12);
+        spin += dt * 0.00003;
+        group.rotation.z = spin;
+        updatePulses(dt);
+        updateBolt(now, dt);
+        if (now - lastFocus > 250) { lastFocus = now; world.setFocus(WORLD_FOCUS[SLIDE_IDS[currentSlideIndex()]]); }
+        world.update(now, dt, mx, my);
+        renderer.clear();
+        renderer.render(scene, camera);
+        renderer.clearDepth();
+        world.render(renderer);
+      }
+      function loop(now) { frame(now); raf = requestAnimationFrame(loop); }
+
+      function renderStatic() {
+        camZ = targetZ;
+        camera.position.set(0, 0, camZ);
+        camera.lookAt(0, 0, camZ - 12);
+        world.setFocus(WORLD_FOCUS[SLIDE_IDS[currentSlideIndex()]]);
+        world.update(4000, 0, 0, 0);
+        renderer.clear();
+        renderer.render(scene, camera);
+        renderer.clearDepth();
+        world.render(renderer);
+      }
+
+      function onMove(e) { mx = (e.clientX / window.innerWidth) * 2 - 1; my = (e.clientY / window.innerHeight) * 2 - 1; }
+      function onScroll() { computeScroll(); if (REDUCE) renderStatic(); }
+      var rt;
+      function onResize() { clearTimeout(rt); rt = setTimeout(function () { build(); if (REDUCE) renderStatic(); }, 160); }
+      function onVis() {
+        if (REDUCE) return;
+        if (document.hidden) cancelAnimationFrame(raf); else { last = performance.now(); raf = requestAnimationFrame(loop); }
+      }
+
+      build();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onResize);
+      document.addEventListener('visibilitychange', onVis);
+      if (REDUCE) { renderStatic(); }
+      else { window.addEventListener('pointermove', onMove, { passive: true }); last = performance.now(); nextStrike = last + 700; raf = requestAnimationFrame(loop); }
+
+      return function () {
+        cancelAnimationFrame(raf); clearTimeout(rt);
+        window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onResize);
+        window.removeEventListener('pointermove', onMove); document.removeEventListener('visibilitychange', onVis);
+        clearGroup(); world.dispose(); sprite.dispose(); renderer.dispose();
+      };
+    }, []);
+    return html`<${React.Fragment}><canvas id="bg" ref=${ref} aria-hidden="true"></canvas><div className="flash" ref=${flashRef} aria-hidden="true"></div><//>`;
+  }
+
+  /* ------------------------------------------------------------------
+     COMPONENTS
+  ------------------------------------------------------------------ */
+  function SectionHead(props) {
+    return html`<div className="sec-head">
+      <p className="eyebrow">${props.eyebrow}</p>
+      ${props.title ? html`<h2 className="sec-title" id=${props.id}>${props.title}</h2>` : null}
+    </div>`;
+  }
+
+  /* ------------------------------------------------------------------
+     THEMES: three colour themes, each with dark and light mode.
+     The colours live in the CSS variables at the top of the stylesheet.
+  ------------------------------------------------------------------ */
+  var THEMES = [
+    { id: 'violet', label: 'Violet', c1: '#8f7dff', c2: '#4f7dff' },
+    { id: 'ocean', label: 'Ocean', c1: '#38bdf8', c2: '#3b82f6' },
+    { id: 'emerald', label: 'Emerald', c1: '#34d399', c2: '#14b8a6' }
+  ];
+  function readTheme() {
+    var d = document.documentElement;
+    return { theme: d.getAttribute('data-theme') || 'violet', mode: d.getAttribute('data-mode') || 'dark' };
+  }
+  function applyTheme(theme, mode) {
+    var d = document.documentElement;
+    d.setAttribute('data-theme', theme); d.setAttribute('data-mode', mode);
+    try { localStorage.setItem('vr-theme', theme); localStorage.setItem('vr-mode', mode); } catch (e) { /* storage can be blocked */ }
+    var mc = document.querySelector('meta[name="theme-color"]');
+    if (mc) mc.setAttribute('content', getComputedStyle(d).getPropertyValue('--bg').trim());
+  }
+  var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+
+  function ThemeControls() {
+    var st = useState(readTheme), cur = st[0], setCur = st[1];
+    useEffect(function () { applyTheme(cur.theme, cur.mode); }, []);
+    function pick(id) { applyTheme(id, cur.mode); setCur({ theme: id, mode: cur.mode }); }
+    function flip() { var m = cur.mode === 'dark' ? 'light' : 'dark'; applyTheme(cur.theme, m); setCur({ theme: cur.theme, mode: m }); }
+    var dark = cur.mode === 'dark';
+    return html`<div className="theme-ctl">
+      <div className="swatches" role="radiogroup" aria-label="Colour theme">
+        ${THEMES.map(function (t) {
+          return html`<button key=${t.id} type="button" role="radio" aria-checked=${cur.theme === t.id} aria-label=${t.label + ' theme'} title=${t.label}
+            className=${'swatch' + (cur.theme === t.id ? ' on' : '')} style=${{ '--sw1': t.c1, '--sw2': t.c2 }} onClick=${function () { pick(t.id); }}></button>`;
+        })}
+      </div>
+      <button className="mode-btn" type="button" aria-label=${dark ? 'Switch to light mode' : 'Switch to dark mode'} title=${dark ? 'Light mode' : 'Dark mode'}
+        onClick=${flip} dangerouslySetInnerHTML=${{ __html: dark ? ICON_SUN : ICON_MOON }}></button>
+    </div>`;
+  }
+
+  function Header(props) {
+    var s = useState(false), open = s[0], setOpen = s[1];
+    return html`<header className="site-header"><div className="wrap"><div className="bar">
+      <a className="brand" href="#home" aria-label="Back to top"><span className="mono-mark">${PROFILE.initials}</span><span>${PROFILE.name}</span></a>
+      <nav className=${'nav' + (open ? ' open' : '')} id="nav" aria-label="Primary" onClick=${function () { setOpen(false); }}>
+        ${NAV.map(function (n) {
+          return html`<a key=${n.id} href=${'#' + n.id} className=${props.activeNav === n.id ? 'active' : ''}>${n.label}</a>`;
+        })}
+      </nav>
+      <${ThemeControls} />
+      <button className="menu-btn" type="button" aria-expanded=${open} aria-controls="nav" onClick=${function () { setOpen(!open); }}>Menu</button>
+    </div></div></header>`;
+  }
+
+  function Dots(props) {
+    return html`<nav className="dots" aria-label="Page sections">
+      ${SLIDES.map(function (s) {
+        return html`<a key=${s.id} href=${'#' + s.id} data-label=${s.label} aria-label=${s.label} className=${props.active === s.id ? 'active' : ''}></a>`;
+      })}
+    </nav>`;
+  }
+
+  function AutoButton(props) {
+    return html`<button className="auto" type="button" aria-pressed=${props.on} onClick=${props.onToggle}>
+      <span className="led"></span><span>${props.on ? 'Auto scroll: on' : 'Auto scroll: off'}</span>
+      <i key=${props.cycle + ':' + props.on} className=${'prog' + (props.on ? ' run' : '')} style=${{ '--d': props.delay + 'ms' }}></i>
+    </button>`;
+  }
+
+  function Hero() {
+    return html`<section className="slide" id="home" aria-label="Introduction"><div className="wrap hero">
+      <div>
+        <span className="status"><span className="dot"></span>Open to entry-level AI/ML roles</span>
+        <h1><span className="grad">${PROFILE.name}</span></h1>
+        <p className="role">${PROFILE.role}</p>
+        <p className="degree">${PROFILE.degree}</p>
+        <p className="intro">I apply machine learning, deep learning, generative AI, NLP and LLMs to build practical AI-powered solutions. I recently completed a five-month AI &amp; ML internship.</p>
+        <div className="cta">
+          <a className="btn primary" href="#projects">View Projects</a>
+          <button className="btn" type="button" onClick=${downloadResume}>Download Resume</button>
+          <a className="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div className="portrait-wrap"><div className="portrait"><div className="portrait-inner">
+        <div style=${{ height: '100%' }} dangerouslySetInnerHTML=${{ __html: SVG_PORTRAIT }}></div>
+        <div className="portrait-tag"><span>Vishwa Rajadurai</span><span>AI / ML</span></div>
+      </div></div></div>
+    </div></section>`;
+  }
+
+  function About() {
+    return html`<section className="slide" id="about" aria-labelledby="about-h"><div className="wrap">
+      <${SectionHead} eyebrow="About" title="Aspiring AI/ML engineer, ready to build" id="about-h" />
+      <div className="about-grid">
+        <div className="about-copy">
+          <p>I am Vishwa, an <strong>aspiring AI/ML Engineer</strong> and B.Tech student in <strong>Artificial Intelligence and Data Science</strong> from Pudukkottai, Tamil Nadu. I am looking for an entry-level opportunity to apply Machine Learning, Deep Learning, Generative AI, NLP and LLM knowledge to practical AI-powered solutions.</p>
+          <p>My <strong>AI &amp; ML internship</strong> at SDL Creative Groups covered machine learning, deep learning, generative AI, prompt engineering, LLM applications, NLP, Python and n8n workflow automation.</p>
+          <p>I have built four machine learning projects: car identification and classification, house price prediction, student performance prediction and bus timing prediction. I also built a students data chatbot.</p>
+        </div>
+        <div className="interests">
+          ${INTERESTS.map(function (i) {
+            return html`<div key=${i[0]} className="card interest"><h3>${i[0]}</h3><p>${i[1]}</p></div>`;
+          })}
+        </div>
+      </div>
+    </div></section>`;
+  }
+
+  function Skills() {
+    return html`<section className="slide" id="skills" aria-labelledby="skills-h"><div className="wrap">
+      <${SectionHead} eyebrow="Technical skills" title="What I work with" id="skills-h" />
+      <div className="skills">
+        ${SKILLS.map(function (g) {
+          return html`<div key=${g[0]} className="card skill-group"><h3>${g[0]}</h3>
+            <div className="chips">${g[1].map(function (s) { return html`<span key=${s} className="chip">${s}</span>`; })}</div></div>`;
+        })}
+      </div>
+    </div></section>`;
+  }
+
+  function Experience() {
+    return html`<section className="slide" id="experience" aria-labelledby="exp-h"><div className="wrap">
+      <${SectionHead} eyebrow="Internship experience" title="Where I applied it" id="exp-h" />
+      <article className="card exp">
+        <div className="exp-meta"><h3>${EXPERIENCE.role}</h3><p className="company">${EXPERIENCE.company}</p><p className="when">${EXPERIENCE.when}</p></div>
+        <div className="exp-cols">
+          ${EXPERIENCE.groups.map(function (g) {
+            return html`<div key=${g[0]}><h4>${g[0]}</h4>
+              <ul className="clean">${g[1].map(function (li) { return html`<li key=${li}>${li}</li>`; })}</ul></div>`;
+          })}
+        </div>
+      </article>
+    </div></section>`;
+  }
+
+  function ProjectSlide(props) {
+    var p = props.project;
+    function btn(label, href, primary) {
+      var on = !!href;
+      return html`<a className=${'btn small' + (primary ? ' primary' : '')} href=${on ? href : '#' + p.id} target=${on ? '_blank' : null} rel=${on ? 'noopener' : null} aria-disabled=${on ? null : 'true'} tabIndex=${on ? null : -1}>${label}</a>`;
+    }
+    return html`<section className="slide" id=${p.id} aria-label=${p.title}><div className="wrap">
+      <${SectionHead} eyebrow=${'Featured projects · ' + p.n + ' of ' + PROJECTS.length} title=${p.n === 1 ? 'Things I have built' : null} id="proj-h" />
+      <article className="card project">
+        <div className="shot" dangerouslySetInnerHTML=${{ __html: p.ui }}></div>
+        <div className="p-body">
+          <p className="p-kicker">${p.kicker}</p>
+          <h3>${p.title}</h3>
+          <p className="p-sum">${p.summary}</p>
+          <dl className="p-facts">
+            ${p.facts.map(function (f) { return html`<div key=${f[0]}><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`; })}
+          </dl>
+          <div className="chips">${p.tags.map(function (t) { return html`<span key=${t} className="chip tag">${t}</span>`; })}</div>
+          <div className="p-actions">${btn('GitHub', p.github || PROFILE.github, false)}${btn('Live Demo', p.demo, true)}</div>
+        </div>
+      </article>
+    </div></section>`;
+  }
+
+  function Education() {
+    return html`<section className="slide" id="education" aria-labelledby="edu-h"><div className="wrap">
+      <${SectionHead} eyebrow="Education" title="Academic background" id="edu-h" />
+      <div className="edu">
+        <div className="card"><h3>B.Tech in Artificial Intelligence and Data Science</h3>
+          <p className="sub">Mahath Amma Institute of Engineering and Technology</p>
+          <p className="sub">Academic year: 2023 to 2027</p></div>
+        <div className="card"><h4>Areas of focus</h4>
+          <div className="chips">${COURSES.map(function (c) { return html`<span key=${c} className="chip">${c}</span>`; })}</div></div>
+      </div>
+    </div></section>`;
+  }
+
+  function CertList(props) {
+    return html`<ul className="cert-list">${props.items.map(function (i) {
+      return html`<li key=${i[0]}><b>${i[0]}</b><span>${i[1]}</span></li>`;
+    })}</ul>`;
+  }
+
+  function Achievements() {
+    return html`<section className="slide" id="achievements" aria-labelledby="ach-h"><div className="wrap">
+      <${SectionHead} eyebrow="Certification and achievements" title="Certification and milestones" id="ach-h" />
+      <div className="cert-grid">
+        <div className="card"><h3>Certification</h3><${CertList} items=${CERTS} /></div>
+        <div className="card"><h3>Milestones</h3><${CertList} items=${ACHIEVEMENTS} /></div>
+      </div>
+    </div></section>`;
+  }
+
+  function getCap(name) {
+    try { return window.claude && window.claude.use ? Promise.resolve(window.claude.use(name)).catch(function () { return null; }) : Promise.resolve(null); }
+    catch (e) { return Promise.resolve(null); }
+  }
+  function saveMessage(v) {
+    return Promise.all([getCap('db'), getCap('user')]).then(function (r) {
+      var db = r[0], u = r[1];
+      if (!db || !u) return false;
+      return u.id().then(function (uid) {
+        if (!uid) return false;
+        var ref = db.collection('messages').doc(uid);
+        return ref.get().then(function (snap) {
+          var items = (snap.exists && snap.data() && snap.data().items) || [];
+          items = items.concat([{ mid: Date.now() + '-' + Math.random().toString(36).slice(2, 7), name: v.name.trim(), email: v.email.trim(), subject: v.subject.trim() || 'Portfolio enquiry', message: v.message.trim(), createdAt: Date.now(), read: false }]);
+          return ref.set({ items: items });
+        }).then(function () { return true; });
+      });
+    }).catch(function () { return false; });
+  }
+
+  function Admin() {
+    var a = useState(false), isAdmin = a[0], setIsAdmin = a[1];
+    var o = useState(false), open = o[0], setOpen = o[1];
+    var m = useState([]), msgs = m[0], setMsgs = m[1];
+    var st = useState('loading'), status = st[0], setStatus = st[1];
+    useEffect(function () {
+      var alive = true;
+      getCap('user').then(function (u) { if (!u) return null; return u.canEdit().then(function (ok) { if (alive) setIsAdmin(!!ok); }); }).catch(function () {});
+      return function () { alive = false; };
+    }, []);
+    useEffect(function () {
+      if (!isAdmin) return;
+      var unsub = null, dead = false;
+      var t = setTimeout(function () { setStatus('slow'); }, 10000);
+      getCap('db').then(function (db) {
+        if (dead) return;
+        if (!db) { clearTimeout(t); setStatus('nodb'); return; }
+        unsub = db.collection('messages').onSnapshot(function (snap) {
+          clearTimeout(t); setStatus('ok');
+          var arr = [];
+          snap.docs.forEach(function (d) { ((d.data() || {}).items || []).forEach(function (x) { var y = {}; for (var k in x) y[k] = x[k]; y.docId = d.id; y.id = d.id + ':' + x.mid; arr.push(y); }); });
+          arr.sort(function (p, q) { return (q.createdAt || 0) - (p.createdAt || 0); });
+          setMsgs(arr);
+        }, function () { clearTimeout(t); setStatus('error'); });
+      });
+      return function () { dead = true; clearTimeout(t); if (unsub) unsub(); };
+    }, [isAdmin]);
+    function act(x, change) {
+      getCap('db').then(function (db) {
+        if (!db) return;
+        var ref = db.collection('messages').doc(x.docId);
+        ref.get().then(function (snap) {
+          var items = ((snap.exists && snap.data() && snap.data().items) || []);
+          items = change(items);
+          return ref.set({ items: items });
+        }).catch(function () {});
+      });
+    }
+    if (!isAdmin) return null;
+    var unread = msgs.filter(function (x) { return !x.read; }).length;
+    return html`<${React.Fragment}>
+      <button className="inbox-btn" type="button" onClick=${function () { setOpen(true); }}>Inbox${unread ? html`<b>${unread}</b>` : null}</button>
+      ${open ? html`<div className="admin" role="dialog" aria-label="Admin inbox"><div className="admin-in">
+        <div className="admin-top"><h2>Admin inbox</h2><button className="btn small" type="button" onClick=${function () { setOpen(false); }}>Close</button></div>
+        ${status === 'loading' ? html`<p className="note">Loading messages...</p>` : null}
+        ${status === 'slow' ? html`<p className="note">Messages are taking a while to load. They may be out of date.</p>` : null}
+        ${status === 'nodb' || status === 'error' ? html`<p className="note">The message store is not available right now.</p>` : null}
+        ${status === 'ok' && !msgs.length ? html`<p className="note">No messages yet.</p>` : null}
+        ${msgs.map(function (x) {
+          return html`<article key=${x.id} className=${'msg' + (x.read ? '' : ' unread')}>
+            <h3>${x.subject || 'Portfolio enquiry'}</h3>
+            <p className="mm">${x.name} · ${x.email} · ${x.createdAt ? new Date(x.createdAt).toLocaleString() : ''}</p>
+            <pre>${x.message}</pre>
+            <div className="acts">
+              <a className="btn small primary" href=${'mailto:' + x.email + '?subject=' + encodeURIComponent('Re: ' + (x.subject || 'Portfolio enquiry'))}>Reply</a>
+              ${x.read ? null : html`<button className="btn small" type="button" onClick=${function () { act(x, function (items) { return items.map(function (i) { if (i.mid === x.mid) { var n = {}; for (var k in i) n[k] = i[k]; n.read = true; return n; } return i; }); }); }}>Mark read</button>`}
+              <button className="btn small" type="button" onClick=${function () { act(x, function (items) { return items.filter(function (i) { return i.mid !== x.mid; }); }); }}>Delete</button>
+            </div>
+          </article>`;
+        })}
+      </div></div>` : null}
+    <//>`;
+  }
+
+  function ContactForm() {
+    var f = useState({ name: '', email: '', subject: '', message: '' }), vals = f[0], setVals = f[1];
+    var e = useState(''), err = e[0], setErr = e[1];
+    var s = useState(null), draft = s[0], setDraft = s[1];
+    var cp = useState('Copy message'), copyLabel = cp[0], setCopyLabel = cp[1];
+    var sn = useState(false), sending = sn[0], setSending = sn[1];
+    var so = useState(false), sentOk = so[0], setSentOk = so[1];
+    function field(k) { return function (ev) { var n = {}; for (var x in vals) n[x] = vals[x]; n[k] = ev.target.value; setVals(n); }; }
+    function submit(ev) {
+      ev.preventDefault();
+      if (!vals.name.trim() || !vals.email.trim() || !vals.message.trim()) { setErr('Please fill in your name, email and message.'); setDraft(null); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(vals.email.trim())) { setErr('Enter a valid email address, for example you@company.com.'); setDraft(null); return; }
+      setErr(''); setSentOk(false); setDraft(null); setSending(true);
+      var text = 'Subject: ' + (vals.subject.trim() || 'Portfolio enquiry') + '\nFrom: ' + vals.name.trim() + ' <' + vals.email.trim() + '>\n\n' + vals.message.trim();
+      saveMessage(vals).then(function (ok) {
+        setSending(false);
+        if (ok) { setSentOk(true); setVals({ name: '', email: '', subject: '', message: '' }); } else { setDraft(text); }
+      });
+    }
+    /* To receive messages, send the form values to a service such as Formspree or Netlify Forms inside submit(). */
+    return html`<form className="card" onSubmit=${submit} noValidate>
+      <div className="row2">
+        <label htmlFor="cName">Name<input id="cName" type="text" autoComplete="name" placeholder="Your full name" value=${vals.name} onChange=${field('name')} /></label>
+        <label htmlFor="cEmail">Email<input id="cEmail" type="email" autoComplete="email" placeholder="you@company.com" value=${vals.email} onChange=${field('email')} /></label>
+      </div>
+      <label htmlFor="cSubject">Subject<input id="cSubject" type="text" placeholder="Role, project or question" value=${vals.subject} onChange=${field('subject')} /></label>
+      <label htmlFor="cMsg">Message<textarea id="cMsg" placeholder="Tell me about the role or project." value=${vals.message} onChange=${field('message')}></textarea></label>
+      <div className="form-note" role="status" aria-live="polite">${err}</div>
+      ${draft ? html`<div className="sent">
+        <p>Direct sending is not available in this view, so nothing was stored. Please send it by email instead.</p>
+        <pre>${draft}</pre>
+        <div className="p-actions" style=${{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}><a className="btn small primary" href=${'mailto:' + PROFILE.email + '?subject=' + encodeURIComponent(vals.subject.trim() || 'Portfolio enquiry') + '&body=' + encodeURIComponent(draft)}>Open in email app</a><button className="btn small" type="button" onClick=${function () {
+          copyText(draft, function (ok) { setCopyLabel(ok ? 'Copied' : 'Select and copy'); setTimeout(function () { setCopyLabel('Copy message'); }, 1800); });
+        }}>${copyLabel}</button></div>
+      </div>` : null}
+      ${sentOk ? html`<div className="sent"><p>Message sent. Thank you, I will get back to you soon.</p></div>` : null}
+      <div><button className="btn primary" type="submit" disabled=${sending}>${sending ? 'Sending...' : 'Send message'}</button></div>
+    </form>`;
+  }
+
+  function Contact() {
+    var c = useState('Copy'), label = c[0], setLabel = c[1];
+    return html`<section className="slide" id="contact" aria-labelledby="contact-h"><div className="wrap">
+      <${SectionHead} eyebrow="Contact" title="Let us talk about AI/ML opportunities" id="contact-h" />
+      <div className="contact">
+        <div>
+          <p className="lede" style=${{ marginTop: 0 }}>I am looking for entry-level AI/ML Engineer and Machine Learning Engineer roles. Send a message or reach me through the links below.</p>
+          <div className="links">
+            <div className="card link-row">
+              <div><div className="k">Email</div><div className="v">${PROFILE.email}</div></div>
+              <button className="copy-btn" type="button" onClick=${function () {
+                copyText(PROFILE.email, function (ok) { setLabel(ok ? 'Copied' : 'Select and copy'); setTimeout(function () { setLabel('Copy'); }, 1800); });
+              }}>${label}</button>
+            </div>
+            <a className="card link-row" href=${PROFILE.linkedin} target="_blank" rel="noopener"><div><div className="k">LinkedIn</div><div className="v">${PROFILE.linkedinLabel}</div></div><span aria-hidden="true">→</span></a>
+            <a className="card link-row" href=${PROFILE.github || '#contact'} target=${PROFILE.github ? '_blank' : null} rel=${PROFILE.github ? 'noopener' : null} aria-disabled=${PROFILE.github ? null : 'true'} style=${PROFILE.github ? null : { opacity: .5, pointerEvents: 'none' }}><div><div className="k">GitHub</div><div className="v">${PROFILE.githubLabel || PROFILE.github || 'Add your GitHub link'}</div></div><span aria-hidden="true">→</span></a>
+            <button className="card link-row" type="button" onClick=${downloadResume} style=${{ width: '100%', textAlign: 'left', font: 'inherit', color: 'inherit', cursor: 'pointer' }}><div><div className="k">Resume</div><div className="v">Download Resume (PDF)</div></div><span aria-hidden="true">↓</span></button>
+          </div>
+        </div>
+        <${ContactForm} />
+      </div>
+      <footer>
+        <span>© ${new Date().getFullYear()} ${PROFILE.name}. AI/ML Engineer.</span>
+        <span>${PROFILE.degree}</span>
+      </footer>
+    </div></section>`;
+  }
+
+  function App() {
+    var active = useActiveSlide();
+    var DELAY = 8000;
+    var auto = useAutoScroll(DELAY);
+    var slide = SLIDES.filter(function (s) { return s.id === active; })[0];
+    return html`<${React.Fragment}>
+      <${Background3D} />
+      <div className="scrim"></div>
+      <${Header} activeNav=${slide ? slide.nav : null} />
+      <${Dots} active=${active} />
+      <${AutoButton} on=${auto.on} cycle=${auto.cycle} delay=${DELAY} onToggle=${auto.toggle} />
+      <${Admin} />
+      <main>
+        <${Hero} />
+        <${About} />
+        <${Skills} />
+        <${Experience} />
+        ${PROJECTS.map(function (p) { return html`<${ProjectSlide} key=${p.id} project=${p} />`; })}
+        <${Education} />
+        <${Achievements} />
+        <${Contact} />
+      </main>
+    <//>`;
+  }
+
+  ReactDOM.createRoot(document.getElementById('root')).render(html`<${App} />`);
+})();
+</script>
+
+</body></html>
